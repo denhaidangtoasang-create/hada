@@ -19,12 +19,13 @@
 <script src="/assets/hd.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"HADA AI Studio","serviceType":"Tự động hoá sản xuất nội dung bằng AI cho nhà sáng tạo","url":"https://hadavn.com/ai/","areaServed":"VN","provider":{"@type":"Person","name":"HADA","url":"https://hadavn.com/"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://m.me/863132256880383"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Bảng giá tham khảo HADA AI Studio","itemListElement":[{"@type":"Offer","name":"Thumbnail Shorts 9:16","price":"40000","priceCurrency":"VND","url":"https://hadavn.com/ai/thumbnail/"},{"@type":"Offer","name":"Thumbnail video dài 16:9","price":"90000","priceCurrency":"VND","url":"https://hadavn.com/ai/thumbnail/"},{"@type":"Offer","name":"Poster / ảnh bài đăng 1:1","price":"25000","priceCurrency":"VND","url":"https://hadavn.com/ai/bai-dang/"},{"@type":"Offer","name":"Tiêu đề + mô tả + hashtag","price":"20000","priceCurrency":"VND","url":"https://hadavn.com/ai/mo-ta-seo/"},{"@type":"Offer","name":"Kiểm duyệt trước đăng","price":"15000","priceCurrency":"VND","url":"https://hadavn.com/ai/kiem-duyet/"},{"@type":"Offer","name":"Trả lời bình luận tự động (kênh/tháng)","price":"1200000","priceCurrency":"VND","url":"https://hadavn.com/ai/binh-luan/"},{"@type":"Offer","name":"Tự động đăng & lên lịch đa nền tảng (kênh/tháng)","price":"900000","priceCurrency":"VND","url":"https://hadavn.com/ai/dang-lich/"},{"@type":"Offer","name":"Video AI ngắn 15–30s","price":"300000","priceCurrency":"VND","url":"https://hadavn.com/ai/video-ai/"},{"@type":"Offer","name":"Lồng tiếng đa ngữ + phụ đề karaoke (phút)","price":"120000","priceCurrency":"VND","url":"https://hadavn.com/ai/long-tieng/"},{"@type":"Offer","name":"Voice clone đọc kịch bản (phút)","price":"60000","priceCurrency":"VND","url":"https://hadavn.com/ai/long-tieng/"},{"@type":"Offer","name":"Nhạc nền AI cho Shorts (bản)","price":"80000","priceCurrency":"VND","url":"https://hadavn.com/ai/long-tieng/"},{"@type":"Offer","name":"Website cá nhân / gian hàng affiliate","price":"4500000","priceCurrency":"VND","url":"https://hadavn.com/ai/web/"},{"@type":"Offer","name":"Đào tạo đội ngũ dùng AI (buổi)","price":"2500000","priceCurrency":"VND","url":"https://hadavn.com/ai/"},{"@type":"Offer","name":"Thiết lập trọn bộ văn phòng AI","price":"9000000","priceCurrency":"VND","url":"https://hadavn.com/ai/"}]}}</script>
 <style>
-:root{--bg:#07060b;--bg2:#0e0c16;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--ink:#f5f2ff;--muted:#a49fb8;--dim:#6d6882;--a1:#ffb547;--a2:#ff4d6d;--a3:#8b5cf6;--a4:#22d3ee;--ok:#10b981;--grad:linear-gradient(100deg,var(--a1),var(--a2) 40%,var(--a3) 75%,var(--a4));--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+:root{--bg:#07060b;--bg2:#0e0c16;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--ink:#f5f2ff;--muted:#a49fb8;--dim:#8d88a4;--a1:#ffb547;--a2:#ff4d6d;--a3:#8b5cf6;--a4:#22d3ee;--ok:#10b981;--grad:linear-gradient(100deg,var(--a1),var(--a2) 40%,var(--a3) 75%,var(--a4));--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--a4);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}}
 ::selection{background:var(--a2);color:#fff}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left))}
 .mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
@@ -409,7 +410,7 @@ footer a:hover{color:var(--ink)}
    <p>Những câu lệnh và quy trình HADA dùng thật để làm thumbnail, poster, video AI. Tặng bạn dùng tự do, <b style="color:var(--ink)">cập nhật mỗi ngày</b> bởi kỹ sư AI trực trang. <span id="khoinfo" class="mono" style="font-size:11px;color:var(--a4)"></span></p>
   </div>
   <div class="kbar">
-   <div class="ksearch" style="display:grid;grid-template-columns:1.4fr 1fr;gap:8px"><input id="kq" type="search" placeholder="Tìm: thumbnail, Dreamina, sửa tay, poster, vòng lặp…" aria-label="Tìm câu lệnh" autocomplete="off"><input id="kname" type="text" placeholder="Tên nhân vật của bạn → thay [NHÂN VẬT CHÍNH]" aria-label="Tên nhân vật của bạn" autocomplete="off" maxlength="40"></div>
+   <div class="ksearch" style="display:grid;grid-template-columns:1.4fr 1fr;gap:8px"><input id="kq" type="search" placeholder="Tìm: thumbnail, Dreamina, sửa tay, loop, ảnh bìa… (hiểu từ đồng nghĩa)" aria-label="Tìm câu lệnh" autocomplete="off"><input id="kname" type="text" placeholder="Tên nhân vật của bạn → thay [NHÂN VẬT CHÍNH]" aria-label="Tên nhân vật của bạn" autocomplete="off" maxlength="40"></div>
    <div class="kchips" id="kcat" role="group" aria-label="Lọc theo nhóm"></div>
    <div class="kchips" id="ktool" role="group" aria-label="Lọc theo công cụ"></div>
   </div>
@@ -512,6 +513,12 @@ document.getElementById('copyq').onclick=async()=>{const L=lines();if(!L.length)
 /* ---- kho câu lệnh miễn phí: tải prompts.json, tìm không dấu, lọc, sao chép ---- */
 (function(){
 const fold=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+/* từ đồng nghĩa (chạy trên trình duyệt): khớp nguyên từ, chỉ dùng khi từ gõ trực tiếp không ra */
+const SYNG=[['thumbnail','ảnh bìa','hình thu nhỏ','cover','ảnh đại diện','thumb'],['shorts','9:16','dọc','video ngắn','short','reels','tiktok'],['video dài','16:9','ngang','long','mrbeast','key art'],['sửa tay','bàn tay','ngón','tay','hands','fingers'],['sửa mặt','khuôn mặt','mặt','giống thật','face','khoá mặt'],['poster','câu nói','quote','động lực','1:1','vuông','trích dẫn'],['video ai','dreamina','veo','kling','seedance','runway','sora','flow','hailuo'],['tiểu phẩm','hài','skit','kịch','vui','slapstick'],['lồng tiếng','giọng đọc','voice','elevenlabs','dub','hindi','thuyết minh','giọng nói'],['phụ đề','karaoke','subtitle','sub','caption'],['vòng lặp','loop','lặp','liền mạch'],['biến hình','biến đổi','morph','transform','hoá'],['nhân vật nói','thoại','nhép môi','lipsync','lip sync','nói'],['sản phẩm','affiliate','tiếp thị','quảng cáo','review'],['nối dài','extend','kéo dài','tiếp'],['sửa lỗi','fix','lỗi','sai','hỏng'],['seo','tiêu đề','mô tả','hashtag','từ khoá','keyword','title'],['kiểm duyệt','chính sách','an toàn','policy','bản quyền','vi phạm'],['đăng lịch','lên lịch','cộng đồng','community','schedule','hàng loạt'],['custom gpt','gpt','hướng dẫn','instructions','cấu hình'],['khung','mẫu','template','cấu trúc','brief','khung trống'],['ảnh','hình','image','picture','ảnh tĩnh'],['nhân vật','character','mặt thật','ảnh thật','người thật'],['a/b','ab','thử a/b','abc'],['ma','quỷ','kinh dị','horror','hù'],['siêu xe','xe','ô tô','car'],['đánh nhau','đánh','võ','action','hành động'],['bố cục','chữ','typography','vị trí','layout']];
+const RAWS={},SYN=SYNG.map(g=>g.map(x=>{const f=fold(x);RAWS[f]=x;return f}));
+const syn=w=>{const o=[w];SYN.forEach(g=>{if(g.includes(w))g.forEach(x=>{if(!o.includes(x))o.push(x)})});return o};
+const alts=t=>{const o=syn(t).slice(1);t.split(/\s+/).forEach(w=>syn(w).slice(1).forEach(x=>{if(!o.includes(x)&&!t.includes(x))o.push(x)}));return o};
+const pad=f=>' '+f.replace(/[^a-z0-9]+/g,' ')+' ';
 const list=document.getElementById('klist'),kq=document.getElementById('kq'),kcat=document.getElementById('kcat'),ktool=document.getElementById('ktool'),info=document.getElementById('khoinfo');
 let DATA=[],cat='Tất cả',tool='Tất cả',shown=12,sortPop=false;const kname=document.getElementById('kname');
 let PC={};try{PC=JSON.parse(localStorage.getItem('hd_pc')||'{}')}catch(e){}
@@ -521,13 +528,18 @@ function chips(el,vals,cur,set){el.innerHTML='';vals.forEach(v=>{const b=documen
 function toolKey(t){return (t||'').split(/[\/(]/)[0].trim()||'Khác'}
 function draw(){
  const q=fold(kq.value.trim());
- const F=DATA.filter(it=>(cat==='Tất cả'||it.cat===cat)&&(tool==='Tất cả'||toolKey(it.tool)===tool)&&(!q||q.split(/\s+/).every(w=>it._f.includes(w))));
+ const ws=q?q.split(/\s+/):[];let viaSyn=false;
+ const F=[];DATA.forEach(it=>{if(cat!=='Tất cả'&&it.cat!==cat)return;if(tool!=='Tất cả'&&toolKey(it.tool)!==tool)return;
+  if(!ws.length||ws.every(w=>it._f.includes(w))){it._s=1;F.push(it);return}
+  const has=x=>it._p.includes(' '+x.replace(/[^a-z0-9]+/g,' ').trim()+' ');
+  if(syn(q).slice(1).some(has)||ws.every(w=>it._f.includes(w)||syn(w).slice(1).some(has))){it._s=2;viaSyn=true;F.push(it)}});
+ if(!sortPop)F.sort((a,b)=>a._s-b._s);
  chips(kcat,['Tất cả',...new Set(DATA.map(i=>i.cat))],cat,v=>cat=v);
  chips(ktool,['Tất cả',...new Set(DATA.map(i=>toolKey(i.tool)))],tool,v=>tool=v);
  const sb=document.createElement('button');sb.type='button';sb.textContent='★ Dùng nhiều';sb.classList.toggle('on',sortPop);sb.onclick=()=>{sortPop=!sortPop;shown=12;draw()};ktool.appendChild(sb);
  if(sortPop)F.sort((a,b)=>(PC[b.id]||0)-(PC[a.id]||0));
  list.innerHTML='';
- if(!F.length){list.innerHTML='<div class="kempty">Không có câu lệnh nào khớp. Thử từ khác, ví dụ "thumbnail", "Dreamina", "sửa tay".</div>';return}
+ if(!F.length){list.innerHTML='<div class="kempty">Không có câu lệnh nào khớp. Thử từ khác, ví dụ "thumbnail", "Dreamina", "sửa tay".</div>';info.textContent='0/'+DATA.length+' mục';return}
  F.slice(0,shown).forEach(it=>{const d=document.createElement('article');d.className='kitem';d.id='cl-'+it.id;
   d.innerHTML='<div class="kt"><h3>'+esc(it.title)+'</h3></div><div class="km"><span class="c">'+esc(it.cat)+'</span>'+(it.tool?'<span>'+esc(it.tool)+'</span>':'')+'<span>'+it.text.length.toLocaleString('vi-VN')+' ký tự</span></div>'+(it.use_when?'<p class="kw">'+esc(it.use_when)+'</p>':'')+'<pre tabindex="0">'+esc(fill(it.text))+'</pre><div class="ka"><button type="button" class="cp">📋 Sao chép</button><button type="button" class="ex">Xem đầy đủ</button><button type="button" class="ln">🔗 Link</button></div>';
   const ex=d.querySelector('.ex');ex.onclick=()=>{const o=d.classList.toggle('open');ex.textContent=o?'Thu gọn':'Xem đầy đủ'};
@@ -535,10 +547,10 @@ function draw(){
   d.querySelector('.ln').onclick=async()=>{const u=location.origin+location.pathname+'#cl-'+it.id;try{await navigator.clipboard.writeText(u);say('Đã sao chép link câu lệnh')}catch(e){prompt('Link:',u)}};
   list.appendChild(d)});
  if(F.length>shown){const m=document.createElement('button');m.className='btn kmore';m.type='button';m.textContent='Xem thêm '+(F.length-shown)+' câu lệnh';m.onclick=()=>{shown+=12;draw()};list.appendChild(m)}
- info.textContent=F.length+'/'+DATA.length+' mục';
+ let msg=F.length+'/'+DATA.length+' mục';if(viaSyn){const a=alts(q).map(x=>RAWS[x]).filter(Boolean);if(a.length)msg+=' · hiểu thêm: '+a.slice(0,4).join(', ')+(a.length>4?'…':'')}info.textContent=msg;
 }
 kq.addEventListener('input',()=>{shown=12;draw()});kname.addEventListener('input',()=>draw());try{kname.value=localStorage.getItem('hd_kname')||''}catch(e){}kname.addEventListener('change',()=>{try{localStorage.setItem('hd_kname',kname.value)}catch(e){}});
-fetch('prompts.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DATA=j.items.map(it=>({...it,_f:fold(it.title+' '+it.cat+' '+it.tool+' '+it.use_when+' '+it.text)}));
+fetch('prompts.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DATA=j.items.map(it=>{const _f=fold(it.title+' '+it.cat+' '+it.tool+' '+it.use_when+' '+it.text);return {...it,_f,_p:pad(_f)}});
  const sub=document.querySelector('#kho .head p');if(sub)info.textContent=j.count+' mục · cập nhật '+j.updated.split('-').reverse().join('/');
  draw();
  if(location.hash.startsWith('#cl-')){const id=location.hash.slice(4);const it=DATA.find(x=>x.id===id);if(it){kq.value=it.title;cat='Tất cả';tool='Tất cả';draw();const el=document.getElementById('cl-'+id);if(el){el.classList.add('open');el.querySelector('.ex').textContent='Thu gọn';el.scrollIntoView({block:'start'})}}}
