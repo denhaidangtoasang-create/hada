@@ -11,8 +11,8 @@ function ua(){var m=navigator.userAgent||'';var dev=/iPhone|iPad/.test(m)?'iOS':
 function send(payload,cb){
   if(off()){cb&&cb(false);return}
   var body=JSON.stringify(payload);
-  if(payload.type!=='order'&&navigator.sendBeacon){try{navigator.sendBeacon(HOOK,new Blob([body],{type:'text/plain'}));cb&&cb(true);return}catch(e){}}
-  fetch(HOOK,{method:'POST',headers:{'Content-Type':'text/plain'},body:body,keepalive:true}).then(function(r){cb&&cb(r.ok)}).catch(function(){cb&&cb(false)});
+  /* gửi JSON đúng kiểu để Make đọc được các trường (text/plain → Make bỏ qua nội dung); keepalive giữ gói khi rời trang */
+  fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).then(function(r){cb&&cb(r.ok)}).catch(function(){cb&&cb(false)});
 }
 HD.track=function(item,detail){
   try{var k='hd_t_'+item;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
