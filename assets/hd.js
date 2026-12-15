@@ -32,15 +32,15 @@ var CSS='.hdm{position:fixed;inset:0;z-index:90;background:rgba(4,3,8,.74);backd
 '.hdf button.b.p{border:0;color:#0a0810;background:linear-gradient(100deg,#ffb547,#ff4d6d 40%,#8b5cf6 75%,#22d3ee)}.hdf button.b[disabled]{opacity:.6;cursor:wait}'+
 '.hdf .ok{display:none;text-align:center;padding:18px 0 6px}.hdf.done form{display:none}.hdf.done .ok{display:block}.hdf .ok b{display:block;font-size:20px;margin-bottom:6px}.hdf .ok a{display:inline-flex;margin-top:12px;padding:12px 18px;border-radius:14px;background:#f5f2ff;color:#0a0810;font-weight:700;text-decoration:none}'+
 '.hdf small.n{display:block;color:#6d6882;font-size:11.5px;margin-top:10px;line-height:1.5}.hdf .err{color:#ff8da1;font-size:13px;margin-top:8px;display:none}';
-var SERVICES=['30 thumbnail tự động 99.000đ (tháng đầu)','30 ảnh động lực 99.000đ (tháng đầu)','Đăng 30 video 99.000đ (tháng đầu)','Gói Kênh gọn 990.000đ/tháng','Gói Kênh trọn gói 2.900.000đ/tháng','Thumbnail Shorts 9:16','Thumbnail video dài 16:9','Poster / ảnh bài đăng 1:1','Tiêu đề + mô tả + hashtag','Kiểm duyệt trước đăng','Trả lời bình luận tự động','Tự động đăng & lên lịch đa nền tảng','Video AI ngắn 15–30s','Lồng tiếng đa ngữ + phụ đề karaoke','Voice clone đọc kịch bản','Nhạc nền AI cho Shorts','Website cá nhân / gian hàng affiliate','Đào tạo đội ngũ dùng AI','Thiết lập trọn bộ văn phòng AI','Khác (ghi ở phần ghi chú)'];
+var SERVICES=['Xây dựng văn phòng AI','Khác (ghi ở phần ghi chú)'];
 var modal=null;
 function build(){
   if(modal)return modal;
   var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   modal=document.createElement('div');modal.className='hdm';modal.hidden=true;modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-labelledby','hdf-t');
-  modal.innerHTML='<div class="hdf"><button class="x" type="button" aria-label="Đóng">×</button><h3 id="hdf-t">Đặt dịch vụ AI của HADA</h3><p class="s">Điền 1 phút. HADA trả lời trong 24 giờ kèm mẫu thử miễn phí, chưa cần thanh toán.</p>'+
+  modal.innerHTML='<div class="hdf"><button class="x" type="button" aria-label="Đóng">×</button><h3 id="hdf-t">Xây văn phòng AI cho bạn</h3><p class="s">Điền 1 phút. HADA trả lời trong 24 giờ, chưa cần thanh toán.</p>'+
   '<form novalidate><label for="hdf-sv">Dịch vụ</label><select id="hdf-sv" name="item">'+SERVICES.map(function(s){return '<option>'+s+'</option>'}).join('')+'</select>'+
-  '<div class="row"><div><label for="hdf-q">Số lượng / tháng</label><input id="hdf-q" name="qty" type="number" min="1" max="999" value="10" inputmode="numeric"></div><div><label for="hdf-c">Kênh của bạn (link YouTube/TikTok/Facebook)</label><input id="hdf-c" name="channel" type="url" placeholder="https://…" autocomplete="off"></div></div>'+
+  '<div class="row" style="grid-template-columns:1fr"><input name="qty" type="hidden" value="1"><div><label for="hdf-c">Kênh của bạn (link YouTube/TikTok/Facebook)</label><input id="hdf-c" name="channel" type="url" placeholder="https://…" autocomplete="off"></div></div>'+
   '<label for="hdf-ct">Cách liên hệ lại (Zalo / Messenger / email) <b style="color:#ff8da1">*</b></label><input id="hdf-ct" name="contact" type="text" placeholder="Ví dụ: Zalo 09xx hoặc m.me/… hoặc email" required autocomplete="off">'+
   '<label for="hdf-n">Mô tả thêm (tuỳ chọn)</label><textarea id="hdf-n" name="note" placeholder="Phong cách muốn làm, deadline, ngân sách…"></textarea>'+
   '<div class="err" id="hdf-e"></div><div class="acts"><button class="b p" type="submit">Gửi yêu cầu →</button><button class="b" type="button" data-close>Để sau</button></div>'+
