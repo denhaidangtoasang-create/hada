@@ -22,16 +22,16 @@ HD.track=function(item,detail){
 document.addEventListener('click',function(e){var el=e.target.closest&&e.target.closest('[data-track]');if(el)HD.track(el.getAttribute('data-track'),el.getAttribute('data-detail')||el.getAttribute('href')||el.textContent.trim().slice(0,60))},true);
 
 /* ---------- form đặt dịch vụ ---------- */
-var CSS='.hdm{position:fixed;inset:0;z-index:90;background:rgba(4,3,8,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:16px}'+
-'.hdm[hidden]{display:none}.hdf{width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:#0e0c16;color:#f5f2ff;padding:24px;box-shadow:0 40px 120px -30px #000;font-family:"Be Vietnam Pro",system-ui,sans-serif;position:relative}'+
-'.hdf h3{margin:0 0 4px;font-size:22px;letter-spacing:-.01em}.hdf p.s{margin:0 0 16px;color:#a49fb8;font-size:14px}.hdf label{display:block;font-size:12.5px;color:#a49fb8;margin:10px 0 4px}'+
+var CSS='.hdm{position:fixed;inset:0;z-index:90;background:rgba(10,2,2,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:16px}'+
+'.hdm[hidden]{display:none}.hdf{width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:#200708;color:#fff4dc;padding:24px;box-shadow:0 40px 120px -30px #000;font-family:"Be Vietnam Pro",system-ui,sans-serif;position:relative}'+
+'.hdf h3{margin:0 0 4px;font-size:22px;letter-spacing:-.01em}.hdf p.s{margin:0 0 16px;color:#dcc3a4;font-size:14px}.hdf label{display:block;font-size:12.5px;color:#dcc3a4;margin:10px 0 4px}'+
 '.hdf input,.hdf select,.hdf textarea{width:100%;box-sizing:border-box;font:inherit;color:inherit;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:11px 12px}.hdf textarea{min-height:70px;resize:vertical}'+
-'.hdf input:focus,.hdf select:focus,.hdf textarea:focus{outline:none;border-color:#22d3ee;box-shadow:0 0 0 3px rgba(34,211,238,.2)}.hdf .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:480px){.hdf .row{grid-template-columns:1fr}}'+
-'.hdf .x{position:absolute;right:12px;top:10px;width:36px;height:36px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:transparent;color:#a49fb8;font-size:20px;cursor:pointer}'+
+'.hdf input:focus,.hdf select:focus,.hdf textarea:focus{outline:none;border-color:#f3cd74;box-shadow:0 0 0 3px rgba(243,205,116,.2)}.hdf .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:480px){.hdf .row{grid-template-columns:1fr}}'+
+'.hdf .x{position:absolute;right:12px;top:10px;width:36px;height:36px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:transparent;color:#dcc3a4;font-size:20px;cursor:pointer}'+
 '.hdf .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.hdf button.b{font:inherit;font-weight:700;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:inherit;border-radius:14px;padding:13px 18px;cursor:pointer}'+
-'.hdf button.b.p{border:0;color:#0a0810;background:linear-gradient(100deg,#ffb547,#ff4d6d 40%,#8b5cf6 75%,#22d3ee)}.hdf button.b[disabled]{opacity:.6;cursor:wait}'+
-'.hdf .ok{display:none;text-align:center;padding:18px 0 6px}.hdf.done form{display:none}.hdf.done .ok{display:block}.hdf .ok b{display:block;font-size:20px;margin-bottom:6px}.hdf .ok a{display:inline-flex;margin-top:12px;padding:12px 18px;border-radius:14px;background:#f5f2ff;color:#0a0810;font-weight:700;text-decoration:none}'+
-'.hdf small.n{display:block;color:#6d6882;font-size:11.5px;margin-top:10px;line-height:1.5}.hdf .err{color:#ff8da1;font-size:13px;margin-top:8px;display:none}';
+'.hdf button.b.p{border:0;color:#2a0905;background:linear-gradient(180deg,#ffe7ad,#e9b64c)}.hdf button.b[disabled]{opacity:.6;cursor:wait}'+
+'.hdf .ok{display:none;text-align:center;padding:18px 0 6px}.hdf.done form{display:none}.hdf.done .ok{display:block}.hdf .ok b{display:block;font-size:20px;margin-bottom:6px}.hdf .ok a{display:inline-flex;margin-top:12px;padding:12px 18px;border-radius:14px;background:#fff4dc;color:#2a0905;font-weight:700;text-decoration:none}'+
+'.hdf small.n{display:block;color:#a98c70;font-size:11.5px;margin-top:10px;line-height:1.5}.hdf .err{color:#ffc98a;font-size:13px;margin-top:8px;display:none}';
 var SERVICES=['Xây dựng văn phòng AI','Khác (ghi ở phần ghi chú)'];
 var modal=null;
 function build(){
@@ -41,11 +41,11 @@ function build(){
   modal.innerHTML='<div class="hdf"><button class="x" type="button" aria-label="Đóng">×</button><h3 id="hdf-t">Xây văn phòng AI cho bạn</h3><p class="s">Điền 1 phút. HADA trả lời trong 24 giờ, chưa cần thanh toán.</p>'+
   '<form novalidate><label for="hdf-sv">Dịch vụ</label><select id="hdf-sv" name="item">'+SERVICES.map(function(s){return '<option>'+s+'</option>'}).join('')+'</select>'+
   '<div class="row" style="grid-template-columns:1fr"><input name="qty" type="hidden" value="1"><div><label for="hdf-c">Kênh của bạn (link YouTube/TikTok/Facebook)</label><input id="hdf-c" name="channel" type="url" placeholder="https://…" autocomplete="off"></div></div>'+
-  '<label for="hdf-ct">Cách liên hệ lại (Zalo / Messenger / email) <b style="color:#ff8da1">*</b></label><input id="hdf-ct" name="contact" type="text" placeholder="Ví dụ: Zalo 09xx hoặc m.me/… hoặc email" required autocomplete="off">'+
+  '<label for="hdf-ct">Cách liên hệ lại (Zalo / Messenger / email) <b style="color:#ffc98a">*</b></label><input id="hdf-ct" name="contact" type="text" placeholder="Ví dụ: Zalo 09xx hoặc m.me/… hoặc email" required autocomplete="off">'+
   '<label for="hdf-n">Mô tả thêm (tuỳ chọn)</label><textarea id="hdf-n" name="note" placeholder="Phong cách muốn làm, deadline, ngân sách…"></textarea>'+
   '<div class="err" id="hdf-e"></div><div class="acts"><button class="b p" type="submit">Gửi yêu cầu →</button><button class="b" type="button" data-close>Để sau</button></div>'+
   '<small class="n">Thông tin chỉ dùng để HADA liên hệ báo giá; không chia sẻ cho bên thứ ba. Hệ thống nhận tối đa 100 yêu cầu/ngày; nếu quá tải, bạn nhắn thẳng Messenger nhé.</small></form>'+
-  '<div class="ok"><b>Đã nhận yêu cầu, cảm ơn bạn!</b><span style="color:#a49fb8">HADA sẽ liên hệ trong 24 giờ. Muốn nhanh hơn, nhắn thêm qua Messenger:</span><br><a href="https://m.me/863132256880383" target="_blank" rel="noopener">💬 Mở Messenger</a></div></div>';
+  '<div class="ok"><b>Đã nhận yêu cầu, cảm ơn bạn!</b><span style="color:#dcc3a4">HADA sẽ liên hệ trong 24 giờ. Muốn nhanh hơn, nhắn thêm qua Messenger:</span><br><a href="https://m.me/863132256880383" target="_blank" rel="noopener">💬 Mở Messenger</a></div></div>';
   document.body.appendChild(modal);
   var close=function(){modal.hidden=true;document.body.style.overflow=''};
   modal.addEventListener('click',function(e){if(e.target===modal||e.target.closest('.x')||e.target.closest('[data-close]'))close()});
