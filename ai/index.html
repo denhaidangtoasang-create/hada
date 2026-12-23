@@ -5,22 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>HADA AI Studio – Văn phòng AI tự động cho nhà sáng tạo</title>
 <meta name="description" content="HADA xây văn phòng AI riêng cho bạn: khảo sát công việc, dựng quy trình tự động, bàn giao và hỗ trợ 1 tháng. Đội ngũ AI làm thay bạn việc lặp lại mỗi ngày.">
-<meta name="theme-color" content="#07060b">
+<meta name="theme-color" content="#140304">
 <link rel="canonical" href="https://hadavn.com/ai/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://hadavn.com/ai/"><meta property="og:site_name" content="HADA"><meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="HADA AI Studio – Văn phòng AI tự động cho nhà sáng tạo">
 <meta property="og:description" content="HADA khảo sát, dựng và bàn giao văn phòng AI chạy tự động cho công việc của bạn.">
-<meta property="og:image" content="https://hadavn.com/assets/icon-512.png">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<meta property="og:image" content="https://hadavn.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/icon-192.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Có cần đưa mật khẩu YouTube / Facebook không?","acceptedAnswer":{"@type":"Answer","text":"Không. Bạn thêm HADA làm biên tập viên (YouTube Studio) hoặc người quản lý nội dung (Facebook) với quyền tối thiểu. Bạn thu hồi quyền bất cứ lúc nào."}},{"@type":"Question","name":"Nội dung có bị dùng để làm việc khác không?","acceptedAnswer":{"@type":"Answer","text":"Không. Kịch bản, video, hình ảnh của bạn chỉ dùng cho đúng việc bạn đặt. Khuôn mặt thật chỉ dùng khi bạn cho phép bằng văn bản và chỉ trong dự án đó."}}]}</script>
 <script src="/assets/hd.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"HADA AI Studio","serviceType":"Xây dựng văn phòng AI","url":"https://hadavn.com/ai/","areaServed":"VN","provider":{"@type":"Person","name":"HADA","url":"https://hadavn.com/"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://m.me/863132256880383"}}</script>
 <style>
-:root{--bg:#07060b;--bg2:#0e0c16;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--ink:#f5f2ff;--muted:#a49fb8;--dim:#8d88a4;--a1:#ffb547;--a2:#ff4d6d;--a3:#8b5cf6;--a4:#22d3ee;--ok:#10b981;--grad:linear-gradient(100deg,var(--a1),var(--a2) 40%,var(--a3) 75%,var(--a4));--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+:root{--bg:#140304;--bg2:#200708;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--ink:#fff4dc;--muted:#dcc3a4;--dim:#b89a7c;--a1:#f3cd74;--a2:#e9a03c;--a3:#e5683f;--a4:#f3cd74;--ok:#10b981;--grad:linear-gradient(180deg,#ffe7ad,#e9b64c);--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
@@ -35,31 +35,31 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button,inp
 #fx{position:fixed;inset:0;z-index:0;pointer-events:none}
 .aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(90px);opacity:.5}
 .aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen;animation:drift 24s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:46vw;height:46vw;left:4%;top:0;background:#22d3ee44}
-.aurora i:nth-child(2){width:40vw;height:40vw;right:4%;top:18%;background:#8b5cf666;animation-duration:30s}
-.aurora i:nth-child(3){width:36vw;height:36vw;left:34%;top:50%;background:#ff4d6d44;animation-duration:26s}
+.aurora i:nth-child(1){width:46vw;height:46vw;left:4%;top:0;background:#f3cd7444}
+.aurora i:nth-child(2){width:40vw;height:40vw;right:4%;top:18%;background:#e5683f66;animation-duration:30s}
+.aurora i:nth-child(3){width:36vw;height:36vw;left:34%;top:50%;background:#e9a03c44;animation-duration:26s}
 @keyframes drift{to{transform:translate(6vw,-5vh) scale(1.15)}}
 .grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 80%);opacity:.5}
 main,nav,footer{position:relative;z-index:2}
 .progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--grad);z-index:60}
 
 nav{position:sticky;top:0;z-index:50;padding:12px 0}
-nav .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 10px;border:1px solid var(--line);border-radius:18px;background:rgba(14,12,22,.7);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%)}
-.homebtn{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;border:1px solid var(--line2);background:var(--glass2);color:var(--ink);transition:background .2s,color .2s,transform .2s}.homebtn:hover{background:var(--ink);color:#0a0810;transform:translateY(-1px)}
+nav .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 10px;border:1px solid var(--line);border-radius:18px;background:rgba(24,5,6,.7);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%)}
+.homebtn{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;border:1px solid var(--line2);background:var(--glass2);color:var(--ink);transition:background .2s,color .2s,transform .2s}.homebtn:hover{background:var(--ink);color:#2a0905;transform:translateY(-1px)}
 .brandrow{display:flex;align-items:center;gap:10px;min-width:0}
 .logo{font-weight:900;font-size:19px;letter-spacing:.03em;display:flex;align-items:center;gap:9px;white-space:nowrap}
-.logo b{width:28px;height:28px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-size:14px;color:#0a0810;box-shadow:0 0 24px #22d3ee55}
+.logo b{width:28px;height:28px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-size:14px;color:#2a0905;box-shadow:0 0 24px #f3cd7455}
 .logo small{font-weight:600;color:var(--muted);font-size:13px}
 .navl{display:flex;gap:4px;align-items:center}
 .navl a{padding:8px 13px;border-radius:11px;font-size:14px;color:var(--muted)}.navl a:hover{color:var(--ink);background:var(--glass2)}
-.navl a.cta{background:var(--ink);color:#0a0810;font-weight:700}
+.navl a.cta{background:var(--ink);color:#2a0905;font-weight:700}
 @media (max-width:760px){.navl a:not(.cta){display:none}.logo small{display:none}}
 
 .hero{padding-block:70px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 @media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:40px}}
 .office,.hero>div{min-width:0}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--line2);border-radius:999px;background:var(--glass);font-size:13px;color:var(--muted)}
-.pill .live{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:#22d3ee22;color:#7eeaf7;font-weight:700;font-size:11px;letter-spacing:.08em}
+.pill .live{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:#f3cd7422;color:#ffe7ad;font-weight:700;font-size:11px;letter-spacing:.08em}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--a4);box-shadow:0 0 0 0 var(--a4);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
 h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font-weight:900;margin:20px 0 18px}
@@ -68,7 +68,7 @@ h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font
 .cta{display:flex;gap:12px;flex-wrap:wrap}@media (max-width:900px){.cta{justify-content:center}}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:14px;font-weight:700;font-size:15px;border:1px solid var(--line2);background:var(--glass);transition:transform .2s,border-color .2s;cursor:pointer}
 .btn:hover{border-color:var(--ink);transform:translateY(-1px)}
-.btn.primary{border:0;color:#0a0810;background:var(--grad);background-size:200% 100%;animation:flow 6s linear infinite;box-shadow:0 10px 40px -10px #22d3ee99}
+.btn.primary{border:0;color:#2a0905;background:var(--grad);background-size:200% 100%;animation:flow 6s linear infinite;box-shadow:0 10px 40px -10px #f3cd7499}
 .hero-meta{display:flex;gap:28px;margin-top:36px;color:var(--dim);font-size:13px;flex-wrap:wrap}
 @media (max-width:900px){.hero-meta{justify-content:center}}
 .hero-meta b{display:block;color:var(--ink);font-size:22px;font-weight:800}
@@ -85,8 +85,8 @@ h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font
 .task .st{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--dim);flex:none}
 .task.on .st{color:var(--ok)}
 .task.on .st::before{content:"● "}
-.o3d{position:relative;height:400px;border-radius:18px;overflow:hidden;background:#05070d;border:1px solid rgba(130,175,255,.26);box-shadow:0 0 0 1px rgba(94,231,255,.06),inset 0 0 90px rgba(94,231,255,.05);margin-bottom:10px}
-.o3d::after{content:"";position:absolute;inset:8px;pointer-events:none;z-index:6;border-radius:10px;opacity:.55;background:linear-gradient(#5ee7ff,#5ee7ff) top left/20px 2px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) top left/2px 20px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) top right/20px 2px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) top right/2px 20px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) bottom left/20px 2px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) bottom left/2px 20px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) bottom right/20px 2px no-repeat,linear-gradient(#5ee7ff,#5ee7ff) bottom right/2px 20px no-repeat}
+.o3d{position:relative;height:400px;border-radius:18px;overflow:hidden;background:#140304;border:1px solid rgba(240,199,102,.26);box-shadow:0 0 0 1px rgba(255,214,140,.06),inset 0 0 90px rgba(255,214,140,.05);margin-bottom:10px}
+.o3d::after{content:"";position:absolute;inset:8px;pointer-events:none;z-index:6;border-radius:10px;opacity:.55;background:linear-gradient(#ffe0a0,#ffe0a0) top left/20px 2px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) top left/2px 20px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) top right/20px 2px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) top right/2px 20px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) bottom left/20px 2px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) bottom left/2px 20px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) bottom right/20px 2px no-repeat,linear-gradient(#ffe0a0,#ffe0a0) bottom right/2px 20px no-repeat}
 .o3dc{position:absolute;inset:0}.o3dc canvas{display:block;width:100%!important;height:100%!important;touch-action:pan-y;cursor:grab;outline:none}.o3dc canvas:active{cursor:grabbing}
 .o3dl{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:4}
 .tg{position:absolute;left:0;top:0;display:flex;align-items:center;gap:5px;pointer-events:auto;cursor:pointer;white-space:nowrap;will-change:transform;font:600 10.5px/1 var(--mono);letter-spacing:.04em;color:#eaf1ff;background:rgba(7,11,22,.76);border:1px solid var(--dc,#4a5878);border-radius:99px;padding:4px;box-shadow:0 0 14px -5px var(--dc,#4a5878);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transform:translate(-50%,-100%);transition:padding .15s}
@@ -99,7 +99,7 @@ h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font
 .tg.on i{opacity:1;box-shadow:0 0 0 0 var(--dc);animation:ping 1.6s infinite}
 .tg em{font-style:normal;font-size:9px;font-weight:700;border-radius:99px;padding:2px 5px;background:#4cd0a0;color:#06241a}
 .tg:not(.on) em{background:rgba(255,255,255,.1);color:var(--muted)}
-.tg.st{padding:4px 8px 4px 6px}.tg.st span{display:inline;font-size:9.5px}.bub{position:absolute;left:0;top:0;max-width:210px;background:rgba(240,245,255,.97);color:#0e1526;font:500 11.5px/1.35 var(--body,inherit);padding:7px 10px;border-radius:11px;pointer-events:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.8),0 0 0 1px rgba(94,231,255,.4);will-change:transform;z-index:3}.bub::after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg);border-radius:2px}@media (max-width:520px){.bub{max-width:150px;font-size:10.5px}.tg.st span{display:none}}
+.tg.st{padding:4px 8px 4px 6px}.tg.st span{display:inline;font-size:9.5px}.bub{position:absolute;left:0;top:0;max-width:210px;background:rgba(240,245,255,.97);color:#0e1526;font:500 11.5px/1.35 var(--body,inherit);padding:7px 10px;border-radius:11px;pointer-events:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.8),0 0 0 1px rgba(255,214,140,.4);will-change:transform;z-index:3}.bub::after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg);border-radius:2px}@media (max-width:520px){.bub{max-width:150px;font-size:10.5px}.tg.st span{display:none}}
 .o3dhint{position:absolute;left:12px;bottom:10px;z-index:5;font:500 11px var(--mono);letter-spacing:.06em;color:rgba(190,205,235,.75);background:rgba(7,11,22,.6);border:1px solid var(--line2);border-radius:99px;padding:4px 10px;pointer-events:none}
 .office.has3d .task{display:none}
 .office.has3d .o3d{margin-bottom:0}
@@ -127,7 +127,7 @@ h2{font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.03em;font-
 .role ul{margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;display:grid;gap:3px}
 .role .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--dim);flex-wrap:wrap}
 .role .foot b{color:var(--ink);font-size:14px}
-.role .foot .fl{display:flex;gap:6px;align-items:center}.role .foot .more{font-size:12px;color:var(--a4);font-weight:600}.role .foot .ob{border:0;background:var(--ink);color:#0a0810;font:inherit;font-weight:800;font-size:12px;border-radius:9px;padding:6px 10px;cursor:pointer}.role .foot .ob:hover{background:var(--a4)}
+.role .foot .fl{display:flex;gap:6px;align-items:center}.role .foot .more{font-size:12px;color:var(--a4);font-weight:600}.role .foot .ob{border:0;background:var(--ink);color:#2a0905;font:inherit;font-weight:800;font-size:12px;border-radius:9px;padding:6px 10px;cursor:pointer}.role .foot .ob:hover{background:var(--a4)}
 
 .gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}@media (max-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
 .gal .g{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2);isolation:isolate}.gal .g.v{aspect-ratio:9/16}.gal .g.s{aspect-ratio:1}.gal .g img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.gal .g:hover img{transform:scale(1.05)}
@@ -135,7 +135,7 @@ h2{font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.03em;font-
 @media (max-width:520px){.gal{grid-template-columns:repeat(3,1fr);gap:6px}.gal .g span{font-size:9px;padding:3px 5px;left:4px;right:4px;bottom:4px}}
 .toggle{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--glass)}
 .toggle button{border:0;background:transparent;color:var(--muted);font-weight:600;font-size:14px;padding:8px 14px;border-radius:9px;cursor:pointer}
-.toggle button.on{background:var(--ink);color:#0a0810}
+.toggle button.on{background:var(--ink);color:#2a0905}
 .ptable{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg2)}
 .prow{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:12px;align-items:center;padding:16px 22px;border-top:1px solid var(--line)}
 .prow:first-child{border-top:0;background:var(--glass);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
@@ -149,7 +149,7 @@ h2{font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.03em;font-
 .prow .q input::-webkit-outer-spin-button,.prow .q input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .prow.cat{background:rgba(255,255,255,.025);padding:10px 22px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--a4);display:block}
 @media (max-width:760px){.prow{grid-template-columns:1fr auto;grid-template-areas:"n q" "p u";padding:14px 16px}.prow .n{grid-area:n}.prow .q{grid-area:q}.prow .p{grid-area:p}.prow .u{grid-area:u;text-align:right}.prow:first-child{display:none}.prow.cat{padding:10px 16px}}
-.sum{position:sticky;bottom:12px;margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;border-radius:20px;border:1px solid var(--line2);background:rgba(14,12,22,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 60px -20px #000;z-index:5}
+.sum{position:sticky;bottom:12px;margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;border-radius:20px;border:1px solid var(--line2);background:rgba(24,5,6,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 60px -20px #000;z-index:5}
 .sum .tot b{font-size:clamp(22px,3vw,30px);font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .sum .tot small{display:block;color:var(--muted);font-size:12.5px}
 .sum .acts{display:flex;gap:8px;flex-wrap:wrap}
@@ -175,31 +175,31 @@ h2{font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.03em;font-
 @media (max-width:860px){.api{grid-template-columns:1fr}}
 .api h3{font-size:clamp(24px,3.4vw,38px);margin:8px 0 10px;letter-spacing:-.02em}
 .api p{color:var(--muted);margin:0 0 18px}
-.code{font-family:var(--mono);font-size:12.5px;line-height:1.7;border:1px solid var(--line2);border-radius:18px;background:#05040a;padding:18px 20px;overflow:auto;color:#cfc9e6}
+.code{font-family:var(--mono);font-size:12.5px;line-height:1.7;border:1px solid var(--line2);border-radius:18px;background:#05040a;padding:18px 20px;overflow:auto;color:#e8d0ae}
 .code .k{color:var(--a4)}.code .s{color:var(--a1)}.code .c{color:var(--dim)}
-.soon{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;background:#ffb54722;color:#ffd08a;font-weight:700;font-size:11px;letter-spacing:.08em;font-family:var(--mono)}
+.soon{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;background:#f3cd7422;color:#ffd08a;font-weight:700;font-size:11px;letter-spacing:.08em;font-family:var(--mono)}
 
 .kbar{display:grid;gap:10px;margin-bottom:18px}
 @media (max-width:600px){.ksearch{grid-template-columns:1fr!important}}
 .ksearch input{width:100%;height:50px;border-radius:16px;border:1px solid var(--line2);background:rgba(255,255,255,.04);padding:0 18px;font-size:15px}
-.ksearch input:focus{border-color:var(--a4);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+.ksearch input:focus{border-color:var(--a4);outline:none;box-shadow:0 0 0 3px rgba(243,205,116,.2)}
 .kchips{display:flex;gap:6px;flex-wrap:wrap}
 .kchips button{border:1px solid var(--line2);background:var(--glass);color:var(--muted);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s}
-.kchips button.on{background:var(--ink);color:#0a0810;border-color:var(--ink)}
+.kchips button.on{background:var(--ink);color:#2a0905;border-color:var(--ink)}
 .klist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media (max-width:820px){.klist{grid-template-columns:1fr}}
 .kitem{border:1px solid var(--line);border-radius:20px;background:var(--bg2);padding:18px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
 .kitem .kt{display:flex;justify-content:space-between;gap:10px;align-items:start}
 .kitem h3{margin:0;font-size:16px;line-height:1.35;letter-spacing:-.01em}
 .kitem .km{display:flex;gap:6px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
 .kitem .km span{padding:3px 8px;border:1px solid var(--line);border-radius:7px}
-.kitem .km span.c{color:var(--a4);border-color:rgba(34,211,238,.35)}
+.kitem .km span.c{color:var(--a4);border-color:rgba(243,205,116,.35)}
 .kitem .kw{margin:0;color:var(--muted);font-size:13.5px}
-.kitem pre{margin:0;white-space:pre-wrap;word-break:break-word;font:13px/1.6 var(--mono);color:#d9d4ee;background:#05040a;border:1px solid var(--line);border-radius:14px;padding:14px;max-height:120px;overflow:hidden;position:relative;transition:max-height .3s}
+.kitem pre{margin:0;white-space:pre-wrap;word-break:break-word;font:13px/1.6 var(--mono);color:#f3dfc0;background:#05040a;border:1px solid var(--line);border-radius:14px;padding:14px;max-height:120px;overflow:hidden;position:relative;transition:max-height .3s}
 .kitem pre::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,#05040a)}
 .kitem.open pre{max-height:none;overflow:auto}.kitem.open pre::after{display:none}
 .kitem .ka{display:flex;gap:8px;flex-wrap:wrap}
 .kitem .ka button{border:1px solid var(--line2);background:var(--glass);border-radius:11px;padding:8px 13px;font-size:13px;font-weight:700;cursor:pointer}
-.kitem .ka button.cp{background:var(--ink);color:#0a0810;border-color:var(--ink)}
+.kitem .ka button.cp{background:var(--ink);color:#2a0905;border-color:var(--ink)}
 .kempty{grid-column:1/-1;text-align:center;padding:40px;border:1px dashed var(--line2);border-radius:20px;color:var(--muted)}
 .kmore{grid-column:1/-1;justify-self:center}
 .faq{display:grid;gap:10px;max-width:860px}
@@ -210,9 +210,9 @@ details[open] summary::after{content:"–"}
 details p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
 
 .contact{position:relative;border-radius:32px;padding:clamp(40px,6vw,80px) clamp(22px,5vw,60px);text-align:center;overflow:hidden;border:1px solid var(--line2);isolation:isolate}
-.contact::before{content:"";position:absolute;inset:-50%;z-index:-2;background:conic-gradient(from 0deg,#22d3ee,#8b5cf6,#ff4d6d,#ffb547,#22d3ee);animation:spin 18s linear infinite;opacity:.35;filter:blur(60px)}
+.contact::before{content:"";position:absolute;inset:-50%;z-index:-2;background:conic-gradient(from 0deg,#f3cd74,#e5683f,#e9a03c,#f3cd74,#f3cd74);animation:spin 18s linear infinite;opacity:.35;filter:blur(60px)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.contact::after{content:"";position:absolute;inset:1px;border-radius:31px;z-index:-1;background:rgba(10,9,16,.86)}
+.contact::after{content:"";position:absolute;inset:1px;border-radius:31px;z-index:-1;background:rgba(20,4,5,.86)}
 .contact p{color:var(--muted);max-width:560px;margin:16px auto 28px}
 .contact .cta{justify-content:center}
 
@@ -223,9 +223,13 @@ footer a:hover{color:var(--ink)}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}
-.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;padding:12px 18px;border-radius:14px;background:var(--ink);color:#0a0810;font-weight:700;font-size:14px;z-index:70;transition:.3s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;padding:12px 18px;border-radius:14px;background:var(--ink);color:#2a0905;font-weight:700;font-size:14px;z-index:70;transition:.3s;pointer-events:none}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}#fx{display:none}}
+/* chim Lạc */
+.hall-img{width:100%;height:auto;border-radius:22px;border:1px solid rgba(240,199,102,.34);margin:0 0 26px}.nav-cta{background:var(--grad)!important;color:#2a0905!important}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}h1{letter-spacing:-.01em;line-height:1.1}h2{letter-spacing:-.005em;line-height:1.16}.logo{color:var(--a1)}.logo img{flex:none}
+.grid-bg{display:none}.grad{background:linear-gradient(180deg,#fff0c4,#f3cd74 45%,#d2953a);-webkit-background-clip:text;background-clip:text;color:transparent;animation:none;padding-bottom:.14em}
 </style>
 </head>
 <body>
@@ -235,7 +239,7 @@ footer a:hover{color:var(--ink)}
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <nav><div class="wrap"><div class="bar">
- <div class="brandrow"><a class="homebtn" href="/" aria-label="Về trang chủ hadavn.com" title="Trang chủ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></a><a class="logo" href="#top"><b>H</b>HADA <small>AI Studio</small></a></div>
+ <div class="brandrow"><a class="homebtn" href="/" aria-label="Về trang chủ hadavn.com" title="Trang chủ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></a><a class="logo" href="#top"><img src="/assets/chim-lac.svg" alt="" width="34" height="30">HADA <small>AI Studio</small></a></div>
  <div class="navl"><a href="#doi-ngu">Đội ngũ AI</a><a href="#bang-gia">Dịch vụ</a><a href="#quy-trinh">Quy trình</a><a href="#kho">Kho câu lệnh</a><a class="cta" href="https://m.me/863132256880383" target="_blank" rel="noopener">Nhận tư vấn ↗</a></div>
 </div></div></nav>
 
@@ -276,20 +280,21 @@ footer a:hover{color:var(--ink)}
    <div><div class="mono">01 · Đội ngũ nhân sự AI</div><h2>9 vị trí, một văn phòng không bao giờ nghỉ</h2></div>
    <p>Mỗi vị trí là một quy trình HADA đã chạy thật trên kênh của mình, có kiểm tra chất lượng và nhật ký từng việc.</p>
   </div>
-  <div class="team">
-   <div class="role rv" style="--c:#ffb547"><div class="in"><div class="top"><div class="ico">🎨</div><span class="num">01</span></div><div><h3>Nhân viên Thumbnail</h3><div class="tag">Shorts 9:16 · Video dài 16:9</div></div>
+  <img class="hall-img" src="/assets/van-phong-ai.webp" srcset="/assets/van-phong-ai-860.webp 860w, /assets/van-phong-ai.webp 1672w" sizes="(max-width:1180px) 100vw, 1144px" alt="Chín robot đầu chim Lạc làm việc quanh mặt trống đồng" width="1672" height="941" loading="lazy">
+   <div class="team">
+   <div class="role rv" style="--c:#f3cd74"><div class="in"><div class="top"><div class="ico">🎨</div><span class="num">01</span></div><div><h3>Nhân viên Thumbnail</h3><div class="tag">Shorts 9:16 · Video dài 16:9</div></div>
     <p>Bắt khung hình đẹp nhất, giữ đúng khuôn mặt thật, chữ nghệ thuật hoà vào cảnh, soát kỹ từng cánh tay và bố cục, rồi đặt thẳng vào YouTube Studio.</p>
     <ul><li>Phong cách riêng cho từng kênh</li><li>Bản A/B cho video dài</li><li>Tuân thủ chính sách YouTube</li></ul>
     </div></div>
-   <div class="role rv d1" style="--c:#ff4d6d"><div class="in"><div class="top"><div class="ico">🖼️</div><span class="num">02</span></div><div><h3>Thiết kế bài đăng</h3><div class="tag">Poster 1:1 · Ảnh cộng đồng · Banner</div></div>
+   <div class="role rv d1" style="--c:#e9a03c"><div class="in"><div class="top"><div class="ico">🖼️</div><span class="num">02</span></div><div><h3>Thiết kế bài đăng</h3><div class="tag">Poster 1:1 · Ảnh cộng đồng · Banner</div></div>
     <p>Poster câu nói, ảnh thông báo, banner kênh với khuôn mặt thật của bạn, mỗi ảnh một phong cách, lên lịch đăng cộng đồng tự động hàng ngày.</p>
     <ul><li>Song ngữ Việt – Anh</li><li>Lịch đăng 07:00 mỗi ngày</li><li>Không trùng mẫu</li></ul>
     </div></div>
-   <div class="role rv d2" style="--c:#8b5cf6"><div class="in"><div class="top"><div class="ico">✍️</div><span class="num">03</span></div><div><h3>Biên tập mô tả &amp; SEO</h3><div class="tag">Tiêu đề · Mô tả · Hashtag · Phụ đề</div></div>
+   <div class="role rv d2" style="--c:#e5683f"><div class="in"><div class="top"><div class="ico">✍️</div><span class="num">03</span></div><div><h3>Biên tập mô tả &amp; SEO</h3><div class="tag">Tiêu đề · Mô tả · Hashtag · Phụ đề</div></div>
     <p>Viết tiêu đề gây tò mò nhưng không giật tít, mô tả chuẩn SEO, hashtag theo chủ đề, phụ đề và bản dịch tiếng Anh / Hindi khi cần.</p>
     <ul><li>Giọng văn riêng của kênh</li><li>Đa ngôn ngữ</li><li>Kèm link sản phẩm đúng chỗ</li></ul>
     </div></div>
-   <div class="role rv" style="--c:#22d3ee"><div class="in"><div class="top"><div class="ico">💬</div><span class="num">04</span></div><div><h3>Chăm sóc bình luận</h3><div class="tag">YouTube · Facebook · TikTok</div></div>
+   <div class="role rv" style="--c:#f3cd74"><div class="in"><div class="top"><div class="ico">💬</div><span class="num">04</span></div><div><h3>Chăm sóc bình luận</h3><div class="tag">YouTube · Facebook · TikTok</div></div>
     <p>Đọc bình luận mới, trả lời theo giọng kênh, ghim câu hay, gắn link sách / sản phẩm đúng ngữ cảnh, bỏ qua spam, báo cáo những bình luận cần bạn tự trả lời.</p>
     <ul><li>Không trả lời máy móc</li><li>Có danh sách từ cấm</li><li>Báo cáo hàng tuần</li></ul>
     </div></div>
@@ -301,15 +306,15 @@ footer a:hover{color:var(--ink)}
     <p>Soát video, thumbnail và mô tả trước khi lên sóng: nội dung nhạy cảm với trẻ em, bạo lực, nhạc bản quyền, lỗi chính tả, link hỏng, thông tin sai.</p>
     <ul><li>Theo chính sách YouTube mới nhất</li><li>Chấm điểm rủi ro + gợi ý sửa</li><li>Lưu hồ sơ kiểm duyệt</li></ul>
     </div></div>
-   <div class="role rv" style="--c:#ff4d6d"><div class="in"><div class="top"><div class="ico">🎬</div><span class="num">07</span></div><div><h3>Đạo diễn video AI</h3><div class="tag">Tiểu phẩm · Quảng cáo · Minh hoạ</div></div>
+   <div class="role rv" style="--c:#e9a03c"><div class="in"><div class="top"><div class="ico">🎬</div><span class="num">07</span></div><div><h3>Đạo diễn video AI</h3><div class="tag">Tiểu phẩm · Quảng cáo · Minh hoạ</div></div>
     <p>Từ một ý tưởng: viết kịch bản 3 cảnh, dựng video bằng Dreamina / Google Flow / Kling với khuôn mặt thật của bạn, phụ đề từ khoá, nâng 1080p, giao file sẵn đăng.</p>
     <ul><li>Video dọc 15–60 giây</li><li>Giọng miền Nam / Bắc / Anh</li><li>Nhiều phiên bản để chọn</li></ul>
     </div></div>
-   <div class="role rv d1" style="--c:#8b5cf6"><div class="in"><div class="top"><div class="ico">🎙️</div><span class="num">08</span></div><div><h3>Lồng tiếng &amp; nhạc</h3><div class="tag">Voice clone · Dub đa ngữ · Nhạc nền</div></div>
+   <div class="role rv d1" style="--c:#e5683f"><div class="in"><div class="top"><div class="ico">🎙️</div><span class="num">08</span></div><div><h3>Lồng tiếng &amp; nhạc</h3><div class="tag">Voice clone · Dub đa ngữ · Nhạc nền</div></div>
     <p>Nhân bản giọng của bạn để đọc kịch bản, lồng tiếng video sang tiếng Anh / Hindi với phụ đề karaoke, nhạc nền AI không lo bản quyền cho Shorts.</p>
     <ul><li>Giữ cảm xúc, ngắt nghỉ tự nhiên</li><li>Nhiều giọng trong một video</li><li>File tách lớp tiếng / nhạc</li></ul>
     </div></div>
-   <div class="role rv d2" style="--c:#22d3ee"><div class="in"><div class="top"><div class="ico">🌐</div><span class="num">09</span></div><div><h3>Kỹ sư web &amp; dữ liệu</h3><div class="tag">Landing page · Tủ sách aff · Link-in-bio</div></div>
+   <div class="role rv d2" style="--c:#f3cd74"><div class="in"><div class="top"><div class="ico">🌐</div><span class="num">09</span></div><div><h3>Kỹ sư web &amp; dữ liệu</h3><div class="tag">Landing page · Tủ sách aff · Link-in-bio</div></div>
     <p>Website cá nhân như hadavn.com, gian hàng tiếp thị liên kết tự cập nhật, trang link-in-bio, và một "kỹ sư trực" khám sức khoẻ trang mỗi ngày.</p>
     <ul><li>Tên miền riêng, HTTPS, không quảng cáo</li><li>SEO cơ bản, chạy tốt điện thoại</li><li>Nhật ký thay đổi minh bạch</li></ul>
     </div></div>
@@ -345,9 +350,9 @@ footer a:hover{color:var(--ink)}
    <p>Một dịch vụ duy nhất, làm riêng theo công việc của bạn.</p>
   </div>
   <div class="coop">
-   <div class="cc" style="--c:#22d3ee"><div class="big">🔎</div><h3>Khảo sát</h3><p>Tìm hiểu công việc mỗi ngày của bạn, chọn ra những việc lặp lại nên giao cho AI trước.</p></div>
-   <div class="cc" style="--c:#8b5cf6"><div class="big">⚙️</div><h3>Dựng quy trình</h3><p>Dựng 5 quy trình tự động theo nhu cầu của bạn, chạy thử và kiểm tra chất lượng.</p></div>
-   <div class="cc" style="--c:#ffb547"><div class="big">🤝</div><h3>Bàn giao &amp; hỗ trợ</h3><p>Hướng dẫn bạn tự vận hành, kèm 1 tháng hỗ trợ sau bàn giao.</p></div>
+   <div class="cc" style="--c:#f3cd74"><div class="big">🔎</div><h3>Khảo sát</h3><p>Tìm hiểu công việc mỗi ngày của bạn, chọn ra những việc lặp lại nên giao cho AI trước.</p></div>
+   <div class="cc" style="--c:#e5683f"><div class="big">⚙️</div><h3>Dựng quy trình</h3><p>Dựng 5 quy trình tự động theo nhu cầu của bạn, chạy thử và kiểm tra chất lượng.</p></div>
+   <div class="cc" style="--c:#f3cd74"><div class="big">🤝</div><h3>Bàn giao &amp; hỗ trợ</h3><p>Hướng dẫn bạn tự vận hành, kèm 1 tháng hỗ trợ sau bàn giao.</p></div>
   </div>
   <p class="note"><button class="btn primary" type="button" data-order="Xây dựng văn phòng AI">Xây văn phòng AI cho tôi →</button></p>
  </div>
@@ -414,7 +419,7 @@ footer a:hover{color:var(--ink)}
  <span>© <span id="y"></span> HADA AI Studio · một phần của <a href="/">hadavn.com</a></span>
  <span><a href="/">Trang chủ</a> · <a href="/sach/">Tủ sách</a> · <a href="/picks/">HaDa Picks</a> · <a href="#top">Lên đầu ↑</a></span>
 </div></footer>
-<style>.stk{display:none}@media (max-width:700px){.stk{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:55;display:flex;gap:8px;padding:8px;border:1px solid var(--line2);border-radius:18px;background:rgba(14,12,22,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 40px -10px #000;transform:translateY(140%);transition:transform .25s}.stk.on{transform:none}.stk .btn{flex:1;justify-content:center;text-align:center;white-space:nowrap;padding:12px 10px;font-size:14px;border-radius:12px}body{padding-bottom:84px}}@media (prefers-reduced-motion:reduce){.stk{transition:none}}</style><div class="stk" id="stk" aria-label="Lối tắt đặt dịch vụ"><button class="btn primary" type="button" data-order="Xây dựng văn phòng AI" data-track="thanh dưới" data-detail="văn phòng AI" style="flex:1">🤖 Xây văn phòng AI cho tôi</button></div><script>(function(){var s=document.getElementById("stk"),g=document.getElementById("bang-gia");if(!s)return;function f(){var y=window.scrollY||0,r=g?g.getBoundingClientRect():null,inP=r&&r.top<innerHeight*0.6&&r.bottom>innerHeight*0.2;s.classList.toggle("on",y>520&&!inP)}addEventListener("scroll",f,{passive:true});f()})()</script><div class="toast" id="toast" role="status" aria-live="polite"></div><script>(function(){var g=document.getElementById('bang-gia'),d=document.getElementById('doi-ngu');if(!g||!d)return;d.parentNode.insertBefore(g,d);var i=0;document.querySelectorAll('main section .mono').forEach(function(m){if(/^0[0-9] · /.test(m.textContent))m.textContent='0'+(++i)+m.textContent.slice(2)})})()</script>
+<style>.stk{display:none}@media (max-width:700px){.stk{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:55;display:flex;gap:8px;padding:8px;border:1px solid var(--line2);border-radius:18px;background:rgba(24,5,6,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 40px -10px #000;transform:translateY(140%);transition:transform .25s}.stk.on{transform:none}.stk .btn{flex:1;justify-content:center;text-align:center;white-space:nowrap;padding:12px 10px;font-size:14px;border-radius:12px}body{padding-bottom:84px}}@media (prefers-reduced-motion:reduce){.stk{transition:none}}</style><div class="stk" id="stk" aria-label="Lối tắt đặt dịch vụ"><button class="btn primary" type="button" data-order="Xây dựng văn phòng AI" data-track="thanh dưới" data-detail="văn phòng AI" style="flex:1">🤖 Xây văn phòng AI cho tôi</button></div><script>(function(){var s=document.getElementById("stk"),g=document.getElementById("bang-gia");if(!s)return;function f(){var y=window.scrollY||0,r=g?g.getBoundingClientRect():null,inP=r&&r.top<innerHeight*0.6&&r.bottom>innerHeight*0.2;s.classList.toggle("on",y>520&&!inP)}addEventListener("scroll",f,{passive:true});f()})()</script><div class="toast" id="toast" role="status" aria-live="polite"></div><script>(function(){var g=document.getElementById('bang-gia'),d=document.getElementById('doi-ngu');if(!g||!d)return;d.parentNode.insertBefore(g,d);var i=0;document.querySelectorAll('main section .mono').forEach(function(m){if(/^0[0-9] · /.test(m.textContent))m.textContent='0'+(++i)+m.textContent.slice(2)})})()</script>
 
 <script>
 (function(){
@@ -499,9 +504,9 @@ if(!RM&&c.getContext){const x=c.getContext('2d');let W,H,P=[];const N=innerWidth
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const office=document.getElementById('office'),host=document.getElementById('o3d'),cwrap=document.getElementById('o3dc'),lwrap=document.getElementById('o3dl');
 const ROLES=[
- {n:'Thumbnail',t:'20:00',c:'#ffb547'},{n:'Bài đăng',t:'07:00',c:'#ff4d6d'},{n:'Mô tả & SEO',t:'15:00',c:'#8b5cf6'},
- {n:'Bình luận',t:'22:00',c:'#22d3ee'},{n:'Đăng lịch',t:'15:00',c:'#10b981'},{n:'Kiểm duyệt',t:'14:00',c:'#f59e0b'},
- {n:'Video AI',t:'09:30',c:'#ff4d6d'},{n:'Lồng tiếng',t:'11:00',c:'#8b5cf6'},{n:'Web & dữ liệu',t:'10:00',c:'#22d3ee'}];
+ {n:'Thumbnail',t:'20:00',c:'#f3cd74'},{n:'Bài đăng',t:'07:00',c:'#e9a03c'},{n:'Mô tả & SEO',t:'15:00',c:'#e5683f'},
+ {n:'Bình luận',t:'22:00',c:'#f3cd74'},{n:'Đăng lịch',t:'15:00',c:'#10b981'},{n:'Kiểm duyệt',t:'14:00',c:'#f59e0b'},
+ {n:'Video AI',t:'09:30',c:'#e9a03c'},{n:'Lồng tiếng',t:'11:00',c:'#e5683f'},{n:'Web & dữ liệu',t:'10:00',c:'#f3cd74'}];
 function hasGL(){try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}}
 function isOn(t){const d=new Date(),[h,m]=t.split(':').map(Number);return d.getHours()*60+d.getMinutes()>=h*60+m}
 if(!RM&&hasGL()&&'IntersectionObserver' in window){
@@ -519,7 +524,7 @@ async function boot(){
  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
  renderer.shadowMap.enabled=!small;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
  cwrap.appendChild(renderer.domElement);
- const scene=new THREE.Scene();scene.background=new THREE.Color('#05070d');scene.fog=new THREE.Fog('#05070d',22,34);
+ const scene=new THREE.Scene();scene.background=new THREE.Color('#140304');scene.fog=new THREE.Fog('#140304',22,34);
  const cam=new THREE.PerspectiveCamera(28,1,.1,80);cam.position.set(8.4,6.9,9.2);
  const ctl=new OrbitControls(cam,renderer.domElement);ctl.target.set(0,.5,.3);ctl.enablePan=false;ctl.enableZoom=false;ctl.enableDamping=true;ctl.dampingFactor=.06;
  ctl.minPolarAngle=.85;ctl.maxPolarAngle=1.22;ctl.autoRotate=true;ctl.autoRotateSpeed=.5;ctl.touches={ONE:THREE.TOUCH.ROTATE,TWO:THREE.TOUCH.DOLLY_PAN};
@@ -528,23 +533,23 @@ async function boot(){
  const neon=(c,k)=>new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(k||1.6),toneMapped:false});
  const add=(g,m,x,y,z,p,sh)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=sh!==false;o.receiveShadow=true;(p||scene).add(o);return o};
  /* ánh sáng */
- scene.add(new THREE.HemisphereLight('#7fb9ff','#1a1230',.9));
+ scene.add(new THREE.HemisphereLight('#ffc98a','#1a1230',.9));
  const key=new THREE.DirectionalLight('#ffe1b8',1.6);key.position.set(6,11,5);key.castShadow=!small;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-9;key.shadow.camera.right=9;key.shadow.camera.top=9;key.shadow.camera.bottom=-9;key.shadow.bias=-.0005;key.shadow.normalBias=.03;key.shadow.radius=3;scene.add(key);
- const fill=new THREE.PointLight('#5ee7ff',14,18,2);fill.position.set(-5,4,-4);scene.add(fill);
- const fill2=new THREE.PointLight('#9b7bff',10,18,2);fill2.position.set(5,3,4);scene.add(fill2);
+ const fill=new THREE.PointLight('#ffe0a0',14,18,2);fill.position.set(-5,4,-4);scene.add(fill);
+ const fill2=new THREE.PointLight('#ff9d5c',10,18,2);fill2.position.set(5,3,4);scene.add(fill2);
  /* sàn kính + lưới cyan */
- const gc=document.createElement('canvas');gc.width=gc.height=512;const g=gc.getContext('2d');g.fillStyle='#0a0f1c';g.fillRect(0,0,512,512);g.strokeStyle='rgba(94,231,255,.22)';g.lineWidth=2;for(let i=0;i<=512;i+=64){g.beginPath();g.moveTo(i,0);g.lineTo(i,512);g.stroke();g.beginPath();g.moveTo(0,i);g.lineTo(512,i);g.stroke()}
+ const gc=document.createElement('canvas');gc.width=gc.height=512;const g=gc.getContext('2d');g.fillStyle='#0a0f1c';g.fillRect(0,0,512,512);g.strokeStyle='rgba(255,214,140,.22)';g.lineWidth=2;for(let i=0;i<=512;i+=64){g.beginPath();g.moveTo(i,0);g.lineTo(i,512);g.stroke();g.beginPath();g.moveTo(0,i);g.lineTo(512,i);g.stroke()}
  const gt=new THREE.CanvasTexture(gc);gt.colorSpace=THREE.SRGBColorSpace;gt.wrapS=gt.wrapT=THREE.RepeatWrapping;gt.repeat.set(3,2.4);
  const FW=12.4,FD=9.2;
  add(new RoundedBoxGeometry(FW,.5,FD,3,.18),M('#0d1424',{roughness:.35,metalness:.2}),0,-.26,0).receiveShadow=false;
  const floor=add(new THREE.PlaneGeometry(FW-.5,FD-.5),M('#0b1020',{map:gt,roughness:.25,metalness:.3,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}),0,.03,0,null,false);floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;
- const rim=add(new THREE.BoxGeometry(FW+.06,.04,FD+.06),neon('#5ee7ff',.9),0,-.09,0,null,false);rim.material.transparent=true;rim.material.opacity=.55;rim.receiveShadow=false;
+ const rim=add(new THREE.BoxGeometry(FW+.06,.04,FD+.06),neon('#ffe0a0',.9),0,-.09,0,null,false);rim.material.transparent=true;rim.material.opacity=.55;rim.receiveShadow=false;
  /* lõi AI phía sau: trụ phát sáng + vòng xoay */
  const core=new THREE.Group();core.position.set(0,0,-FD/2+.9);scene.add(core);
  add(new THREE.CylinderGeometry(.55,.7,.25,32),M('#141b2e',{metalness:.5,roughness:.3}),0,.12,0,core);
- const beam=add(new THREE.CylinderGeometry(.14,.22,3.2,24,1,true),new THREE.MeshBasicMaterial({color:new THREE.Color('#5ee7ff').multiplyScalar(1.4),transparent:true,opacity:.35,side:THREE.DoubleSide,toneMapped:false,depthWrite:false}),0,1.85,0,core,false);
- const rings=[];for(let i=0;i<3;i++){const r=add(new THREE.TorusGeometry(.6+i*.28,.025,10,64),neon(i===1?'#9b7bff':'#5ee7ff',1.3),0,1.1+i*.55,0,core,false);r.rotation.x=Math.PI/2;rings.push(r)}
- const coreL=new THREE.PointLight('#5ee7ff',22,9,2);coreL.position.set(0,1.8,0);core.add(coreL);
+ const beam=add(new THREE.CylinderGeometry(.14,.22,3.2,24,1,true),new THREE.MeshBasicMaterial({color:new THREE.Color('#ffe0a0').multiplyScalar(1.4),transparent:true,opacity:.35,side:THREE.DoubleSide,toneMapped:false,depthWrite:false}),0,1.85,0,core,false);
+ const rings=[];for(let i=0;i<3;i++){const r=add(new THREE.TorusGeometry(.6+i*.28,.025,10,64),neon(i===1?'#ff9d5c':'#ffe0a0',1.3),0,1.1+i*.55,0,core,false);r.rotation.x=Math.PI/2;rings.push(r)}
+ const coreL=new THREE.PointLight('#ffe0a0',22,9,2);coreL.position.set(0,1.8,0);core.add(coreL);
  /* bàn làm việc + nhân sự AI */
  const deskGeo=new RoundedBoxGeometry(2,.09,.95,2,.04),deskM=M('#1a2238',{roughness:.45,metalness:.15}),legM=M('#2a3450',{metalness:.5,roughness:.4});
  const monF=M('#0f1626',{metalness:.4,roughness:.35}),kbM=M('#232c45');
@@ -560,7 +565,7 @@ async function boot(){
   add(new THREE.BoxGeometry(.62,.03,.2),kbM,0,.8,.1,gp,false);
   /* ghế + người: thân capsule áo màu vị trí, đầu tròn, tay gõ phím */
   const chM=M('#161d31',{roughness:.7});add(new THREE.CylinderGeometry(.26,.26,.06,18),chM,0,.46,.62,gp);add(new THREE.BoxGeometry(.5,.5,.08),chM,0,.75,.86,gp);add(new THREE.CylinderGeometry(.04,.04,.42,8),legM,0,.22,.62,gp);
-  const shirt=new THREE.Color(r.c).lerp(new THREE.Color('#1b2236'),.45);
+  const shirt=new THREE.Color(r.c).lerp(new THREE.Color('#3a0a0c'),.45);
   const body=add(new THREE.CapsuleGeometry(.2,.32,4,12),M(shirt,{roughness:.75}),0,.98,.6,gp);
   const head=add(new THREE.SphereGeometry(.17,18,14),M('#e9bf98',{roughness:.5}),0,1.42,.6,gp);
   add(new THREE.SphereGeometry(.175,18,10,0,Math.PI*2,0,1.5),M(['#1c1712','#3a2a1a','#2a2f4a','#59371d','#101722','#8a3b2a'][i%6],{roughness:.45}),0,1.46,.6,gp);
@@ -580,7 +585,7 @@ async function boot(){
  });
  function glowTex(THREE){if(glowTex.t)return glowTex.t;const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.35,'rgba(255,255,255,.35)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,64,64);return glowTex.t=new THREE.CanvasTexture(c)}
  /* bàn Đăng (chủ văn phòng) và Chánh văn phòng – như HADA Office */
- const STAFF=[{n:'Đăng · chủ văn phòng',c:'#f0a73a',x:-5.3,z:3.3,hair:'#1c1712',glasses:true},{n:'Chánh văn phòng · điều phối',c:'#9b7bff',x:5.3,z:3.3,hair:'#3a2a1a',glasses:false}];
+ const STAFF=[{n:'Đăng · chủ văn phòng',c:'#f0a73a',x:-5.3,z:3.3,hair:'#1c1712',glasses:true},{n:'Chánh văn phòng · điều phối',c:'#ff9d5c',x:5.3,z:3.3,hair:'#3a2a1a',glasses:false}];
  const staffTags=[];
  STAFF.forEach(st=>{const gp=new THREE.Group();gp.position.set(st.x,.03,st.z);gp.rotation.y=st.x<0?.55:-.55;scene.add(gp);
   add(new RoundedBoxGeometry(2.2,.1,1,2,.05),M('#2a2238',{roughness:.4,metalness:.2}),0,.74,0,gp);
@@ -588,7 +593,7 @@ async function boot(){
   add(new THREE.BoxGeometry(1.1,.62,.05),monF,0,1.24,-.3,gp);const sc=add(new THREE.PlaneGeometry(.98,.52),new THREE.MeshBasicMaterial({color:new THREE.Color(st.c).multiplyScalar(1.3),toneMapped:false}),0,1.24,-.27,gp,false);
   add(new THREE.CylinderGeometry(.03,.03,.2,8),M('#333'),0,.9,-.3,gp);
   const chM=M('#1a1426',{roughness:.7});add(new THREE.CylinderGeometry(.3,.3,.07,18),chM,0,.46,.66,gp);add(new THREE.BoxGeometry(.56,.6,.09),chM,0,.8,.92,gp);
-  const shirt=new THREE.Color(st.c).lerp(new THREE.Color('#1b2236'),.35);
+  const shirt=new THREE.Color(st.c).lerp(new THREE.Color('#3a0a0c'),.35);
   add(new THREE.CapsuleGeometry(.22,.34,4,12),M(shirt,{roughness:.7}),0,1.0,.62,gp);add(new THREE.SphereGeometry(.18,18,14),M('#e9bf98',{roughness:.5}),0,1.46,.62,gp);
   add(new THREE.SphereGeometry(.185,18,10,0,Math.PI*2,0,1.5),M(st.hair,{roughness:.45}),0,1.5,.62,gp);
   if(st.glasses){add(new THREE.TorusGeometry(.055,.012,8,16),M('#222',{metalness:.6}),-.07,1.45,.78,gp,false);add(new THREE.TorusGeometry(.055,.012,8,16),M('#222',{metalness:.6}),.07,1.45,.78,gp,false)}
