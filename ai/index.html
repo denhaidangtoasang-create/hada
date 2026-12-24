@@ -59,10 +59,10 @@ nav .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;
 @media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:40px}}
 .office,.hero>div{min-width:0}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--line2);border-radius:999px;background:var(--glass);font-size:13px;color:var(--muted)}
-.pill .live{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:#f3cd7422;color:#ffe7ad;font-weight:700;font-size:11px;letter-spacing:.08em}
+.pill .live{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;flex:none;padding:3px 9px;border-radius:999px;background:#f3cd7422;color:#ffe7ad;font-weight:700;font-size:11px;letter-spacing:.08em}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--a4);box-shadow:0 0 0 0 var(--a4);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
-h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font-weight:900;margin:20px 0 18px}
+h1{font-size:clamp(36px,5vw,62px);line-height:1.04;letter-spacing:-.035em;font-weight:900;margin:20px 0 18px}
 .lead{font-size:clamp(16px,1.7vw,19px);color:var(--muted);max-width:580px;margin:0 0 28px}
 @media (max-width:900px){.lead{margin-inline:auto}}
 .cta{display:flex;gap:12px;flex-wrap:wrap}@media (max-width:900px){.cta{justify-content:center}}
@@ -70,7 +70,7 @@ h1{font-size:clamp(38px,6.4vw,78px);line-height:1.04;letter-spacing:-.035em;font
 .btn:hover{border-color:var(--ink);transform:translateY(-1px)}
 .btn.primary{border:0;color:#2a0905;background:var(--grad);background-size:200% 100%;animation:flow 6s linear infinite;box-shadow:0 10px 40px -10px #f3cd7499}
 .hero-meta{display:flex;gap:28px;margin-top:36px;color:var(--dim);font-size:13px;flex-wrap:wrap}
-@media (max-width:900px){.hero-meta{justify-content:center}}
+@media (max-width:900px){.hero-meta{justify-content:center}}@media (min-width:901px){.hero-meta{flex-wrap:nowrap;gap:22px;line-height:1.4}}
 .hero-meta b{display:block;color:var(--ink);font-size:22px;font-weight:800}
 
 .office{position:relative;border:1px solid var(--line2);border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015));padding:18px;box-shadow:0 40px 120px -40px #000;isolation:isolate}
@@ -256,8 +256,8 @@ h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;font-variant-numeric
   <div class="hero-meta">
    <div><b>5</b>kênh đang vận hành</div>
    <div><b>13</b>kỹ năng tự động</div>
-   <div><b>76</b>câu lệnh đã tinh chỉnh</div>
-   <div><b>365</b>ngày có video mới</div>
+   <div><b id="soCauLenh">87</b>câu lệnh tặng miễn phí</div>
+   <div><b>9</b>vị trí trong đội ngũ AI</div>
   </div>
  </div>
  <div class="office rv" id="office" aria-label="Mô phỏng một ngày làm việc của văn phòng AI">
@@ -472,7 +472,7 @@ function draw(){
 }
 kq.addEventListener('input',()=>{shown=12;draw()});kname.addEventListener('input',()=>draw());try{kname.value=localStorage.getItem('hd_kname')||''}catch(e){}kname.addEventListener('change',()=>{try{localStorage.setItem('hd_kname',kname.value)}catch(e){}});
 fetch('prompts.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DATA=j.items.map(it=>{const _f=fold(it.title+' '+it.cat+' '+it.tool+' '+it.use_when+' '+it.text);return {...it,_f,_p:pad(_f)}});
- const sub=document.querySelector('#kho .head p');if(sub)info.textContent=j.count+' mục · cập nhật '+j.updated.split('-').reverse().join('/');
+ const sub=document.querySelector('#kho .head p');const so=document.getElementById('soCauLenh');if(so)so.textContent=j.count;if(sub)info.textContent=j.count+' mục · cập nhật '+j.updated.split('-').reverse().join('/');
  draw();
  if(location.hash.startsWith('#cl-')){const id=location.hash.slice(4);const it=DATA.find(x=>x.id===id);if(it){kq.value=it.title;cat='Tất cả';tool='Tất cả';draw();const el=document.getElementById('cl-'+id);if(el){el.classList.add('open');el.querySelector('.ex').textContent='Thu gọn';el.scrollIntoView({block:'start'})}}}
 }).catch(()=>{list.innerHTML='<div class="kempty">Chưa tải được kho câu lệnh. Tải lại trang giúp HADA nhé.</div>'});
