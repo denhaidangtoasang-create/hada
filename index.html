@@ -208,9 +208,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
  <ul class="menu" id="menu">
   <li><a class="hot-link" href="#van-phong-ai">Văn phòng AI</a></li>
   <li><a href="#kenh">Kênh</a></li>
-  <li><a href="#video">Video</a></li>
+  <li><a href="#dich-vu">Dịch vụ</a></li>
   <li><a href="/sach/">Tủ sách</a></li>
-  <li><a href="#san-pham">Sản phẩm</a></li>
+  <li><a href="/video-ai/" data-track="nav video ai" data-detail="trang chủ">Video AI</a></li>
   <li><a href="/doitac/">Đối tác</a></li>
   <li><a href="/hop-tac/" data-track="nav hợp tác" data-detail="trang chủ">Hợp tác QC</a></li>
   <li><a href="#ve-hada">Về HADA</a></li>
@@ -243,6 +243,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
  <div><dd data-count="5">5</dd><dt>kênh nội dung</dt></div>
  <div><dd data-count="9">9</dd><dt>vị trí AI đang làm việc</dt></div>
 </dl></div>
+
+<section id="dich-vu" aria-labelledby="dv-h">
+ <style>#dich-vu{padding:clamp(56px,7vw,96px) 0 0}.dvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.dv{position:relative;display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:20px;border:1px solid var(--line2);background:linear-gradient(180deg,var(--glass2),var(--glass));transition:border-color .25s,transform .25s}.dv:hover{border-color:var(--a1);transform:translateY(-3px)}.dv .ic{font-size:30px;line-height:1}.dv b{font:800 24px/1.2 var(--serif);color:var(--ink)}.dv span{color:var(--muted);font-size:15.5px}.dv em{font-style:normal;font-weight:700;color:var(--a1);font-size:15px}.dv i{margin-top:auto;font-style:normal;font-weight:700;color:var(--dark);background:var(--grad);padding:10px 16px;border-radius:10px;align-self:flex-start}.dv.new::before{content:"Mới";position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;color:var(--dark);background:var(--a1);border-radius:999px;padding:2px 10px}</style>
+ <div class="wrap"><div class="head"><h2 id="dv-h">Dịch vụ của HADA</h2><p>Bấm vào dịch vụ bạn cần để xem bảng giá và cách làm. Mỗi dịch vụ có một trang riêng, dễ gửi cho người khác.</p></div>
+  <div class="dvs">
+   <a class="dv" href="/ai/" data-track="dịch vụ" data-detail="văn phòng ai: trang chủ"><span class="ic" aria-hidden="true">🤖</span><b>Xây văn phòng AI</b><span>Dựng đội nhân sự AI làm việc lặp lại mỗi ngày cho bạn: làm video, đăng bài, trả lời bình luận.</span><i>Xem chi tiết</i></a>
+   <a class="dv new" href="/video-ai/" data-track="dịch vụ" data-detail="video ai: trang chủ"><span class="ic" aria-hidden="true">🎬</span><b>Video AI theo yêu cầu</b><span>Gửi ảnh hoặc video, nhận video AI chân thật: làm từ ảnh, đổi nhân vật, đổi bối cảnh.</span><em>Từ 20.000đ / giây</em><i>Xem bảng giá</i></a>
+   <a class="dv" href="/hop-tac/" data-track="dịch vụ" data-detail="hợp tác: trang chủ"><span class="ic" aria-hidden="true">📣</span><b>Hợp tác quảng cáo</b><span>Đưa sản phẩm của bạn vào video trên hệ thống kênh HADA: Facebook, TikTok, YouTube Shorts.</span><em>Từ 3.500.000đ / video</em><i>Xem các gói</i></a>
+   <a class="dv" href="/sach/" data-track="dịch vụ" data-detail="tủ sách: trang chủ"><span class="ic" aria-hidden="true">📚</span><b>Tủ sách và HaDa Picks</b><span>Sách và sản phẩm HADA đã giới thiệu trên kênh, gom lại để bạn dễ tìm và mua.</span><i>Vào tủ sách</i></a>
+  </div>
+ </div>
+</section>
 
 <section id="doi-tac" aria-labelledby="dt-h">
  <div class="wrap"><div class="dt-hd"><h2 id="dt-h">Đối tác đồng hành</h2><a href="/doitac/">Xem tất cả</a></div></div>
@@ -358,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 <div class="so" id="so" hidden role="dialog" aria-modal="true" aria-label="Tìm kiếm toàn trang"><div class="sp"><input id="sq" type="search" placeholder="Tìm kênh, sách, dịch vụ AI, câu lệnh… (không cần dấu)" autocomplete="off" aria-label="Tìm kiếm"><div class="sr" id="sres"><div class="e">Gõ để tìm trong kênh, Tủ sách, dịch vụ AI và kho câu lệnh.</div></div><div class="sf"><span>↑↓ chọn · Enter mở · Esc đóng</span><span id="sinfo" aria-live="polite"></span></div></div></div>
 <footer><div class="wrap">
  <span>© <span id="y"></span> HADA · hadavn.com · Lan toả lòng tốt mỗi ngày</span>
- <span><a href="/ai/">Văn phòng AI</a> · <a href="/sach/">Tủ sách</a> · <a href="/picks/">HaDa Picks</a> · <a href="/doitac/">Đối tác</a> · <a href="/hop-tac/">Hợp tác quảng cáo</a> · <a href="/en/" lang="en">English</a> · <a href="#top">Lên đầu ↑</a></span>
+ <span><a href="/ai/">Văn phòng AI</a> · <a href="/sach/">Tủ sách</a> · <a href="/picks/">HaDa Picks</a> · <a href="/doitac/">Đối tác</a> · <a href="/video-ai/">Video AI</a> · <a href="/hop-tac/">Hợp tác quảng cáo</a> · <a href="/en/" lang="en">English</a> · <a href="#top">Lên đầu ↑</a></span>
 </div></footer>
 <script>
 document.documentElement.classList.add('js');
