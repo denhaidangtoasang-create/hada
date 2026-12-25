@@ -212,6 +212,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
   <li><a href="/sach/">Tủ sách</a></li>
   <li><a href="#san-pham">Sản phẩm</a></li>
   <li><a href="/doitac/">Đối tác</a></li>
+  <li><a href="/hop-tac/" data-track="nav hợp tác" data-detail="trang chủ">Hợp tác QC</a></li>
   <li><a href="#ve-hada">Về HADA</a></li>
   <li><a href="#lien-he">Liên hệ</a></li>
  </ul>
@@ -248,7 +249,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
  <!-- Thêm đối tác mới: chép một thẻ <a class="dt"> bên dưới, đổi link /doitac/doitacN/, logo và tên -->
  <div class="dt-run"><div class="dt-track">
   <a class="dt" href="/doitac/nhaxeutnguyen/" data-track="đối tác" data-detail="nguyễn út: logo trang chủ"><img src="/doitac/nhaxeutnguyen/img/logo.webp" alt="" width="104" height="104"><span><b>Nhà xe Nguyễn Út</b>Xe 7 chỗ đi tỉnh, du lịch, đi tiệc</span></a>
-  <a class="dt moi" href="/doitac/#hop-tac" data-track="đối tác" data-detail="mời hợp tác: trang chủ"><i aria-hidden="true">+</i><span><b>Thương hiệu của bạn</b>Hợp tác cùng HADA</span></a>
+  <a class="dt moi" href="/hop-tac/" data-track="đối tác" data-detail="mời hợp tác: trang chủ"><i aria-hidden="true">+</i><span><b>Thương hiệu của bạn</b>Hợp tác cùng HADA</span></a>
  </div></div>
 </section>
 
@@ -357,7 +358,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 <div class="so" id="so" hidden role="dialog" aria-modal="true" aria-label="Tìm kiếm toàn trang"><div class="sp"><input id="sq" type="search" placeholder="Tìm kênh, sách, dịch vụ AI, câu lệnh… (không cần dấu)" autocomplete="off" aria-label="Tìm kiếm"><div class="sr" id="sres"><div class="e">Gõ để tìm trong kênh, Tủ sách, dịch vụ AI và kho câu lệnh.</div></div><div class="sf"><span>↑↓ chọn · Enter mở · Esc đóng</span><span id="sinfo" aria-live="polite"></span></div></div></div>
 <footer><div class="wrap">
  <span>© <span id="y"></span> HADA · hadavn.com · Lan toả lòng tốt mỗi ngày</span>
- <span><a href="/ai/">Văn phòng AI</a> · <a href="/sach/">Tủ sách</a> · <a href="/picks/">HaDa Picks</a> · <a href="/doitac/">Đối tác</a> · <a href="/en/" lang="en">English</a> · <a href="#top">Lên đầu ↑</a></span>
+ <span><a href="/ai/">Văn phòng AI</a> · <a href="/sach/">Tủ sách</a> · <a href="/picks/">HaDa Picks</a> · <a href="/doitac/">Đối tác</a> · <a href="/hop-tac/">Hợp tác quảng cáo</a> · <a href="/en/" lang="en">English</a> · <a href="#top">Lên đầu ↑</a></span>
 </div></footer>
 <script>
 document.documentElement.classList.add('js');
@@ -427,7 +428,7 @@ const pad=f=>' '+f.replace(/[^a-z0-9]+/g,' ')+' ';
 const smatch=(f,t,ws)=>{if(ws.every(w=>f.includes(w)))return 1;const fp=pad(f),has=x=>fp.includes(' '+x+' ');return (syn(t).slice(1).some(has)||ws.every(w=>f.includes(w)||syn(w).slice(1).some(has)))?2:0};
 let IDX=null;
 const STATIC=[...Object.values(CH).map(c=>({t:c.n,d:c.d,u:c.yt,i:c.e,k:'Kênh'})),
- {t:'Tủ sách Sách Mỗi Ngày',d:'Sách đã giới thiệu trên kênh, mua trên Shopee',u:'/sach/',i:'📚',k:'Trang'},{t:'HaDa Picks',d:'Gear from HaDa videos, Amazon',u:'/picks/',i:'🛒',k:'Trang'},{t:'HADA AI Studio',d:'Xây dựng văn phòng AI riêng cho bạn',u:'/ai/',i:'🤖',k:'Trang'},{t:'Kho câu lệnh miễn phí',d:'Prompt thumbnail, Dreamina, Veo, poster…',u:'/ai/#kho',i:'🎁',k:'Trang'},{t:'Nhà xe Nguyễn Út',d:'Đối tác · xe 7 chỗ đi tỉnh, du lịch, tiệc cưới, sân bay',u:'/doitac/nhaxeutnguyen/',i:'🚗',k:'Đối tác'},{t:'Đối tác đồng hành',d:'Các thương hiệu đồng hành cùng HADA',u:'/doitac/',i:'🤝',k:'Trang'},{t:'Hợp tác với HADA',d:'Nhãn hàng, nhà xuất bản, tài trợ video',u:'#lien-he',i:'🤝',k:'Trang'}];
+ {t:'Tủ sách Sách Mỗi Ngày',d:'Sách đã giới thiệu trên kênh, mua trên Shopee',u:'/sach/',i:'📚',k:'Trang'},{t:'HaDa Picks',d:'Gear from HaDa videos, Amazon',u:'/picks/',i:'🛒',k:'Trang'},{t:'HADA AI Studio',d:'Xây dựng văn phòng AI riêng cho bạn',u:'/ai/',i:'🤖',k:'Trang'},{t:'Kho câu lệnh miễn phí',d:'Prompt thumbnail, Dreamina, Veo, poster…',u:'/ai/#kho',i:'🎁',k:'Trang'},{t:'Nhà xe Nguyễn Út',d:'Đối tác · xe 7 chỗ đi tỉnh, du lịch, tiệc cưới, sân bay',u:'/doitac/nhaxeutnguyen/',i:'🚗',k:'Đối tác'},{t:'Đối tác đồng hành',d:'Các thương hiệu đồng hành cùng HADA',u:'/doitac/',i:'🤝',k:'Trang'},{t:'Hợp tác quảng cáo',d:'Nhãn hàng, shop: các gói, ngành hàng phù hợp, giá từ 3,5 triệu',u:'/hop-tac/',i:'🤝',k:'Trang'}];
 function openS(){so.hidden=false;sq.value='';sres.innerHTML='<div class="e">Gõ để tìm trong kênh, Tủ sách, dịch vụ AI và kho câu lệnh.</div>';setTimeout(()=>sq.focus(),30);document.body.style.overflow='hidden';
  if(!IDX){IDX=STATIC.map(x=>({...x,f:fold(x.t+' '+x.d)}));loadBooks().then(bs=>{bs.forEach(b=>IDX.push({t:b.t,d:(b.why||'')+' · từ '+b.p.toLocaleString('vi-VN')+'đ',u:'/sach/'+b.k.toLowerCase()+'/',i:'📖',k:'Sách',f:fold(b.t+' '+(b.why||'')+' '+(b.goals||[]).join(' '))}));sdraw()});
   fetch('/ai/prompts.json').then(r=>r.json()).then(j=>{j.items.forEach(it=>IDX.push({t:it.title,d:it.cat+' · '+(it.tool||''),u:'/ai/#cl-'+it.id,i:'✨',k:'Câu lệnh',f:fold(it.title+' '+it.cat+' '+it.tool+' '+(it.use_when||''))}));sdraw()}).catch(()=>{})}}
