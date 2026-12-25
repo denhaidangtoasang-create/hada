@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hợp tác quảng cáo cùng HADA · Nhãn hàng, shop, đối tác</title>
-<meta name="description" content="Hợp tác quảng cáo với hệ thống kênh video ngắn HADA: hơn 400.000 người theo dõi, khoảng 400 triệu lượt xem. Lồng ghép sản phẩm, clip review, đăng chéo 3 nền tảng. Giá từ 3.500.000đ.">
+<meta name="description" content="Hợp tác quảng cáo với hệ thống kênh video ngắn HADA trên Facebook, TikTok, YouTube Shorts. Lồng ghép sản phẩm, clip review, đăng chéo 3 nền tảng. Giá từ 3.500.000đ.">
 <meta name="theme-color" content="#160304">
 <link rel="canonical" href="https://hadavn.com/hop-tac/"><link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-<meta property="og:type" content="website"><meta property="og:url" content="https://hadavn.com/hop-tac/"><meta property="og:title" content="Hợp tác quảng cáo cùng HADA"><meta property="og:description" content="Hơn 400.000 người theo dõi, khoảng 400 triệu lượt xem trên Facebook, TikTok, YouTube Shorts. Giá từ 3.500.000đ."><meta property="og:image" content="https://hadavn.com/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:url" content="https://hadavn.com/hop-tac/"><meta property="og:title" content="Hợp tác quảng cáo cùng HADA"><meta property="og:description" content="Hệ thống kênh video ngắn trên Facebook, TikTok, YouTube Shorts. Giá từ 3.500.000đ."><meta property="og:image" content="https://hadavn.com/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <script src="/assets/hd.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
@@ -49,11 +49,11 @@ footer{margin-top:auto;padding:26px 0;border-top:1px solid var(--line);color:var
   <div class="cta"><a class="b" href="#bao-gia" data-track="hợp tác" data-detail="xin báo giá: đầu trang">Xin báo giá chi tiết</a><a class="b2" href="#goi">Xem các gói</a><a class="b2" href="#nganh">Ngành hàng phù hợp</a></div>
  </div>
 
+ <style>.stats{grid-template-columns:repeat(3,1fr)}@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}</style>
  <dl class="stats">
-  <div><dd>400.000+</dd><dt>người theo dõi, tổng các nền tảng</dt></div>
-  <div><dd>~400 triệu</dd><dt>lượt xem, tổng các nền tảng</dt></div>
+  <div><dd id="st-fl">500K+</dd><dt>người theo dõi</dt></div>
+  <div><dd id="st-vw">400M+</dd><dt>lượt xem đa nền tảng</dt></div>
   <div><dd>3</dd><dt>nền tảng: Facebook, TikTok, YouTube Shorts</dt></div>
-  <div><dd>6</dd><dt>kênh nội dung</dt></div>
  </dl>
 
  <section id="kenh">
@@ -116,5 +116,6 @@ footer{margin-top:auto;padding:26px 0;border-top:1px solid var(--line);color:var
   <div class="cta"><a class="b" href="https://m.me/863132256880383" target="_blank" rel="noopener" data-track="messenger" data-detail="hợp tác: xin báo giá">Nhắn Messenger xin báo giá</a><a class="b2" href="https://www.facebook.com/863132256880383" target="_blank" rel="noopener" data-track="facebook" data-detail="hợp tác">Trang Facebook HaDa</a></div>
  </section>
 </main>
+<script>/* số follow, view lấy từ trang chủ để luôn khớp */(function(){fetch('/',{cache:'no-cache'}).then(function(r){return r.text()}).then(function(t){var d=new DOMParser().parseFromString(t,'text/html');var s=d.querySelectorAll('.statwrap dd');function v(e){if(!e)return '';var c=e.getAttribute('data-count');return c?c+(e.getAttribute('data-suf')||''):e.textContent.trim()}var f=v(s[0]),w=v(s[1]);if(f)document.getElementById('st-fl').textContent=f;if(w)document.getElementById('st-vw').textContent=w}).catch(function(){})})();</script>
 <footer><div class="w">© HADA · hadavn.com · <a href="/">Trang chủ</a> · <a href="/doitac/">Đối tác đồng hành</a> · <a href="/ai/">Văn phòng AI</a></div></footer>
 </body></html>
