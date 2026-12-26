@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VETPET · Phần mềm quản lý phòng khám thú y miễn phí năm đầu</title>
+<meta name="description" content="VETPET: phần mềm quản lý phòng khám thú y chạy trên web. Hồ sơ thú cưng, khám chữa, nội trú, lưu chuồng, hoá đơn, nhắc tiêm và đặt lịch online. Miễn phí năm đầu, phòng khám tự đăng ký dùng ngay.">
+<meta name="theme-color" content="#160304">
+<link rel="canonical" href="https://hadavn.com/phan-mem-thu-y/"><link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://hadavn.com/phan-mem-thu-y/"><meta property="og:title" content="VETPET · Phần mềm phòng khám thú y"><meta property="og:description" content="Quản lý phòng khám thú y trên web. Miễn phí năm đầu, đăng ký là dùng ngay."><meta property="og:image" content="https://hadavn.com/assets/og.jpg">
+<script src="/assets/hd.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#140304;--ink:#fff4dc;--muted:#dcc3a4;--a1:#f3cd74;--line:rgba(240,199,102,.24);--card:#200708;--s:"Playfair Display",Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;background:radial-gradient(1000px 520px at 50% -120px,#4a0910,transparent),var(--bg);color:var(--ink);font:400 17px/1.65 "Be Vietnam Pro",-apple-system,"Segoe UI",sans-serif;min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}:focus-visible{outline:2px solid var(--a1);outline-offset:3px}
+.w{width:100%;max-width:1100px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:rgba(20,3,4,.92);border-bottom:1px solid var(--line)}.top .w{display:flex;align-items:center;gap:12px;height:66px}
+.home{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px}.home:hover{background:var(--a1);color:#2a0905}
+.logo{font:900 23px/1 var(--s);color:var(--a1);display:flex;align-items:center;gap:9px}.top .b{margin-left:auto}
+h1,h2,h3{font-family:var(--s);margin:0;text-wrap:balance;line-height:1.14}h1{font-size:clamp(38px,6vw,66px);font-weight:900;color:var(--a1)}h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}h3{font-size:22px;font-weight:800;color:var(--a1)}
+.hd{padding:clamp(48px,7vw,84px) 0 28px}.hd p{color:var(--muted);max-width:36em;margin:14px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border-radius:12px;font-weight:700;background:linear-gradient(180deg,#ffe7ad,#e9b64c);color:#2a0905}
+.b2{display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:12px;font-weight:600;border:1px solid var(--line)}.b2:hover{border-color:var(--a1)}
+.price{display:inline-block;margin-top:18px;padding:10px 16px;border-radius:14px;border:1px solid rgba(255,181,71,.55);background:rgba(255,181,71,.09)}.price b{color:#ffcf6e;font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 0;padding:0}.stats div{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}.stats dd{margin:0;font:900 clamp(26px,3.4vw,36px)/1.1 var(--s);color:var(--a1)}.stats dt{color:var(--muted);font-size:15px}
+section{margin-top:clamp(44px,6vw,72px);scroll-margin-top:84px}section>p.sub{color:var(--muted);max-width:40em;margin:10px 0 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:22px}
+.c{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--card)}.c p{margin:8px 0 0;color:var(--muted);font-size:16px}.c .tag{display:inline-block;font-size:13px;font-weight:700;color:#2a0905;background:var(--a1);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.c ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:16px}.c li{margin:3px 0}
+.ch{font-size:14px;color:var(--a1);font-weight:600;margin-top:10px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card);color:var(--muted)}.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--a1);color:#2a0905;font-weight:700}.steps b{color:var(--ink)}
+.no{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margin-top:16px;color:var(--muted);font-size:16px}
+.end{margin:clamp(48px,6vw,80px) 0;border:1px solid var(--a1);border-radius:22px;padding:clamp(26px,4vw,44px);background:linear-gradient(180deg,#2a090b,#1a0405)}.end p{color:var(--muted);max-width:38em}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+footer{margin-top:auto;padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}footer a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.top .b{padding:9px 14px}}
+.kick{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2a0905;background:var(--a1);border-radius:999px;padding:3px 12px;margin-bottom:14px}
+.vp{display:flex;align-items:center;gap:16px;margin-bottom:14px}.vp img{width:64px;height:64px;border-radius:50%}.vp span{font:900 28px/1 var(--s);color:var(--a1);letter-spacing:.04em}
+.free{display:inline-block;margin-top:18px;padding:10px 16px;border-radius:14px;border:1px solid rgba(255,181,71,.55);background:rgba(255,181,71,.09)}.free b{color:#ffcf6e;font-size:20px}
+.c .ic{font-size:28px;line-height:1;display:block;margin-bottom:8px}
+.stats{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><a class="home" href="/" aria-label="Trang chủ" title="Trang chủ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></a><a class="logo" href="/"><img src="/assets/chim-lac.svg" alt="" width="34" height="30">HADA</a><a class="b" href="https://vetpet.hadavn.com" target="_blank" rel="noopener" data-track="vetpet" data-detail="mở vetpet: đầu trang">Dùng thử miễn phí</a></div></header>
+<main class="w">
+ <div class="hd">
+  <span class="kick">Giải pháp phần mềm thú y</span>
+  <div class="vp"><img src="https://vetpet-app.pages.dev/logo.svg" alt="Logo VETPET" width="64" height="64"><span>VETPET</span></div>
+  <h1>Phần mềm quản lý phòng khám thú y, mở là dùng</h1>
+  <p>VETPET chạy ngay trên trình duyệt, máy tính hay điện thoại đều được, không cần cài đặt. Từ lúc tiếp nhận thú cưng, khám, điều trị, nội trú đến thu tiền và nhắc lịch tiêm, mọi thứ nằm gọn một chỗ.</p>
+  <div class="free">Miễn phí <b>năm đầu tiên</b></div>
+  <div class="cta"><a class="b" href="https://vetpet.hadavn.com" target="_blank" rel="noopener" data-track="vetpet" data-detail="đăng ký: đầu trang">Đăng ký phòng khám</a><a class="b2" href="#tinh-nang">Xem tính năng</a><a class="b2" href="#lien-he">Hỏi HADA</a></div>
+ </div>
+
+ <dl class="stats">
+  <div><dd>0đ</dd><dt>trong năm đầu sử dụng</dt></div>
+  <div><dd>Vài phút</dd><dt>tự đăng ký là dùng ngay, không chờ duyệt</dt></div>
+  <div><dd>24/7</dd><dt>chủ thú cưng tự đặt lịch online</dt></div>
+ </dl>
+
+ <section id="tinh-nang">
+  <h2>VETPET giúp phòng khám những gì</h2>
+  <p class="sub">Làm ra từ chính công việc hằng ngày của phòng khám thú y VINPET, nên đi đúng thứ tự bác sĩ và lễ tân vẫn làm.</p>
+  <div class="g">
+   <div class="c"><span class="ic" aria-hidden="true">🐶</span><h3>Hồ sơ thú cưng</h3><p>Lưu chủ nuôi, từng bé, lịch sử khám, chẩn đoán, đơn thuốc. Tìm lại trong vài giây.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">🩺</span><h3>Khám và điều trị</h3><p>Tiếp nhận, khám, xét nghiệm, chẩn đoán, kê đơn theo từng bước, ai đang làm gì đều thấy rõ.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">🏥</span><h3>Nội trú và lưu chuồng</h3><p>Y lệnh theo giờ, theo dõi hằng ngày, tạm ứng, ra viện tự tính tiền. Quản lý chuồng hotel, nội trú.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">🧾</span><h3>Hoá đơn và thu tiền</h3><p>Bảng giá dịch vụ, hoá đơn in kèm logo phòng khám, mã QR chuyển khoản, hoa hồng nhân viên.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">💉</span><h3>Nhắc tiêm, tái khám</h3><p>Danh sách bé cần gọi hôm nay, 7 ngày, 30 ngày, quá hẹn. Không bỏ sót khách quen.</p></div>
+   <div class="c hot"><span class="ic" aria-hidden="true">📅</span><h3>Đặt lịch online</h3><p>Chủ thú cưng tìm phòng khám gần nhất và tự đặt lịch. Lịch về thẳng màn hình của phòng khám, kèm link và mã QR riêng.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">👥</span><h3>Nhân viên và chấm công</h3><p>Tài khoản riêng cho bác sĩ, lễ tân, quản lý. Chấm công bằng mã PIN.</p></div>
+   <div class="c"><span class="ic" aria-hidden="true">☁️</span><h3>Dữ liệu trên mây</h3><p>Nhiều máy dùng cùng lúc, tự đồng bộ. Không lo hỏng máy mất sổ sách.</p></div>
+  </div>
+ </section>
+
+ <section id="cach-dung">
+  <h2>Bắt đầu trong 3 bước</h2>
+  <ol class="steps">
+   <li><span><b>Đăng ký phòng khám</b> tại <a href="https://vetpet.hadavn.com" target="_blank" rel="noopener" style="text-decoration:underline">vetpet.hadavn.com</a>: tên phòng khám, email, số điện thoại. Dùng được ngay, không cần chờ duyệt.</span></li>
+   <li><span><b>Cài đặt phòng khám:</b> logo, địa chỉ, bảng giá dịch vụ, tài khoản ngân hàng, nhân viên.</span></li>
+   <li><span><b>Bật đặt lịch online</b> bằng cách dán vị trí Google Maps, rồi in mã QR dán ở quầy để khách đặt lần sau.</span></li>
+  </ol>
+  <p class="note">Miễn phí trọn năm đầu tiên kể từ ngày đăng ký. Sau năm đầu mới tính phí duy trì, HADA sẽ báo trước.</p>
+ </section>
+
+ <section class="end" id="lien-he">
+  <h2>Muốn HADA hướng dẫn tận nơi?</h2>
+  <p>Nhắn cho HADA tên phòng khám và điều bạn cần. HADA giúp bạn cài đặt và chỉ nhân viên cách dùng.</p>
+  <div class="cta"><a class="b" href="https://vetpet.hadavn.com" target="_blank" rel="noopener" data-track="vetpet" data-detail="đăng ký: cuối trang">Đăng ký miễn phí</a><a class="b2" href="https://m.me/863132256880383" target="_blank" rel="noopener" data-track="messenger" data-detail="vetpet">Nhắn Messenger</a><a class="b2" href="https://www.facebook.com/863132256880383" target="_blank" rel="noopener" data-track="facebook" data-detail="vetpet">Trang Facebook HaDa</a><a class="b2" href="mailto:hadavn10@gmail.com?subject=VETPET%20ph%E1%BA%A7n%20m%E1%BB%81m%20th%C3%BA%20y" data-track="email" data-detail="vetpet">✉ hadavn10@gmail.com</a></div>
+ </section>
+</main>
+<footer><div class="w">© HADA · hadavn.com · <a href="/">Trang chủ</a> · <a href="/ai/">Văn phòng AI</a> · <a href="/video-ai/">Video AI</a> · <a href="/hop-tac/">Hợp tác quảng cáo</a> · Email hợp tác, báo giá: <a href="mailto:hadavn10@gmail.com">hadavn10@gmail.com</a></div></footer>
+</body></html>
